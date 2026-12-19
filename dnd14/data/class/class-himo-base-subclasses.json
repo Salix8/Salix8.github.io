@@ -97,6 +97,18 @@
 			"classSource": "PHB"
 		},
 		{
+			"name": "Bardo del Colegio de los Skalds",
+			"shortName": "Skalds",
+			"source": "Himo",
+			"subclassFeatures": [
+				"Bardo del Colegio de los Skalds|Bard||Skalds|Himo|3",
+				"Counterdeath|Bard||Skalds|Himo|6",
+				"Gesta de Leyenda|Bard||Skalds|Himo|14"
+			],
+			"className": "Bard",
+			"classSource": "PHB"
+		},
+		{
 			"name": "Colegio del Juego",
 			"shortName": "Juego",
 			"source": "Himo",
@@ -500,6 +512,88 @@
 				"Cambio de Forma|Sorcerer||Vampírico|Himo|6",
 				"Mordisco de Vampiro|Sorcerer||Vampírico|Himo|14",
 				"Regeneración Vampírica|Sorcerer||Vampírico|Himo|18"
+			],
+			"className": "Sorcerer",
+			"classSource": "PHB"
+		},
+		{
+			"name": "Hechicero Archifey",
+			"shortName": "Archifey",
+			"source": "Himo",
+			"additionalSpells": [
+				{
+					"known": {
+						"1": [
+							"Dispersal|GdR",
+							"Animal Friendship|PHB"
+						],
+						"3": [
+							"Spike Growth|PHB",
+							"Pass without Trace|PHB"
+						],
+						"5": [
+							"Migración|GPNM",
+							"Conjure Animals|PHB"
+						],
+						"7": [
+							"Conjure Woodland Beings|PHB",
+							"Guardian of Nature|XGE"
+						],
+						"9": [
+							"Dream|PHB",
+							"Tree Stride|PHB"
+						]
+					}
+				}
+			],
+			"subclassFeatures": [
+				"Hechicero Archifey|Sorcerer||Archifey|Himo|1",
+				"Paso Fey|Sorcerer||Archifey|Himo|6",
+				"Letargo de Cuento|Sorcerer||Archifey|Himo|14",
+				"Manto de Majestad|Sorcerer||Archifey|Himo|18"
+			],
+			"className": "Sorcerer",
+			"classSource": "PHB"
+		},
+		{
+			"name": "Hechicero Titiritero (o Demeri)",
+			"shortName": "Titiritero",
+			"source": "Himo",
+			"additionalSpells": [
+				{
+					"known": {
+						"1": [
+							"Banerjee's Undead Minion|GPNM",
+							"Earth Tremor|XGE"
+						],
+						"3": [
+							"Hold Person|PHB",
+							"Dust Devil|XGE"
+						],
+						"5": [
+							"Erupting Earth|XGE",
+							"Tiny Servant|XGE"
+						],
+						"7": [
+							"Conjure Minor Elementals|PHB",
+							"Control Water|PHB"
+						],
+						"9": [
+							"Conjure Elemental|PHB"
+						]
+					},
+					"prepared": {
+						"6": [
+							"Animate Objects|PHB"
+						]
+					}
+				}
+			],
+			"subclassFeatures": [
+				"Hechicero Titiritero (o Demeri)|Sorcerer||Titiritero|Himo|1",
+				"Terreno Animado|Sorcerer||Titiritero|Himo|6",
+				"Invocador Poderoso|Sorcerer||Titiritero|Himo|14",
+				"Ejército Doble|Sorcerer||Titiritero|Himo|18"
 			],
 			"className": "Sorcerer",
 			"classSource": "PHB"
@@ -1017,6 +1111,66 @@
 			"className": "Barbarian",
 			"classSource": "PHB",
 			"subclassShortName": "Berserker (Himo)",
+			"subclassSource": "Himo",
+			"level": 14
+		},
+		{
+			"name": "Bardo del Colegio de los Skalds",
+			"source": "Himo",
+			"entries": [
+				"Los Skalds son Bardos ambulantes que viajan de taberna en taberna contando historias de antiguas leyendas y dioses de la zona. Más comunes cuanto más al norte viajes, la tradición de los Skalds suele reservarse a enanos y humanos damaranos, pero se conoce de muchas otras razas que participan en estas prácticas. Los skalds son capaces de proyectar tanto la voz que incluso surge la magia de sus palabras.",
+				{
+					"name": "Competencias Extra",
+					"entries": [
+						"Eres competente con {@item Greataxe|PHB|Greataxes}, {@item Battleaxe|PHB|Battleaxes} y {@item Handaxe|PHB|Handaxes}, armaduras medias y escudos. Además eres competente en la skill de {@skill History|Historia}. Mientras lleves equipadas una de las armas mencionadas, puedes usarlas como foco arcano siempre y cuando no estés silenciado o tu objetivo sea sordo."
+					],
+					"type": "entries"
+				},
+				{
+					"name": "Insuflar Valor",
+					"entries": [
+						"Eres capaz de sacar lo mejor de tus aliados en el momento justo. Cuando un aliado tuyo que pueda oirte a 60 ft de ti falle un ataque, salvación o salvación de muerte, puedes gastar un uso de tu inspiración bárdica y añadirlo a la tirada, potencialmente convirtiendo la tirada en un éxito. Además, el objetivo suma esa tirada al daño, lo recibe como HPT o cura esa cantidad de HP, respectivamente."
+					],
+					"type": "entries"
+				}
+			],
+			"className": "Bard",
+			"classSource": "PHB",
+			"subclassShortName": "Skalds",
+			"subclassSource": "Himo",
+			"level": 3
+		},
+		{
+			"name": "Counterdeath",
+			"source": "Himo",
+			"entries": [
+				"Como acción, únicamente en combate, empiezas una actuación épica en la que retrasmites las acciones de tus aliados como los héroes que serán cuando se conviertan en leyendas. La actuación dura 1 minuto, hasta que dejes de usar tu acción para mantenerla, te incapaciten o hasta que decidas acabarla (free). Mientras dure la actuación, tus aliados que puedan oírte a 60 ft reciben HPT al inicio de su turno iguales a tu nivel de bardo, son inmunes a miedo y salvan para muerte con ventaja. Estos HPT stackean con los de Insuflar Valor."
+			],
+			"className": "Bard",
+			"classSource": "PHB",
+			"subclassShortName": "Skalds",
+			"subclassSource": "Himo",
+			"level": 6
+		},
+		{
+			"name": "Gesta de Leyenda",
+			"source": "Himo",
+			"entries": [
+				"Una vez al día, cuando un aliado que te pueda oír a 60 ft caiga a 0 HP en combate, puedes usar tu reacción para revigorizarle con la fuerza de los héroes para mantenerlo en combate. El objetivo, antes siquiera de caer prone e inconsciente, recibe HPT igual a tres veces tu nivel de bardo y mantiene la consciencia. Mientras tenga estos HPT tiene los siguientes beneficios:",
+				{
+					"type": "list",
+					"items": [
+						"No hace salvaciones de muerte y recibir daño no le hace fallar salvaciones de muerte.",
+						"Es inmune a miedo, a la inconsciencia e incapacitación y la magia no le puede hacer actuar en contra de su voluntad.",
+						"Puede darse ventaja a una tirada de su elección por ronda."
+					]
+				},
+				"Este efecto acaba antes si recibe cualquier tipo de curación, si pierde los HPT o pasado un minuto. En el primer caso, el objetivo pierde los efectos y sigue en pie como si no hubiera caído a 0 HP; en el segundo el personaje muere; y en el tercero, pierde los HPT y gana 1 HP.",
+				"Puedes usar este rasgo 1 vez al día."
+			],
+			"className": "Bard",
+			"classSource": "PHB",
+			"subclassShortName": "Skalds",
 			"subclassSource": "Himo",
 			"level": 14
 		},
@@ -3065,6 +3219,229 @@
 			"className": "Sorcerer",
 			"classSource": "PHB",
 			"subclassShortName": "Vampírico",
+			"subclassSource": "Himo",
+			"level": 18
+		},
+		{
+			"name": "Hechicero Archifey",
+			"source": "Himo",
+			"entries": [
+				"Los fey son capaces de hibridar con casi cualquier criatura y maldecir a cualquier ser, sintiente o no, convirtiéndolo así en uno de ellos. Independiente de cuál fuera tu destino, ahora profesas magia fey, te mueves como un fey y ves el mundo como un fey. Cuanto más abrazas este poder, mayor es la fuerza de tu majestuosidad y tu influencia en las mentes ajenas.",
+				{
+					"type": "entries",
+					"name": "Habla Animal",
+					"entries": [
+						"Tienes el conjuro de {@spell Speak with Animals} siempre activo en ti mismo. No se considera un rasgo mágico para casos de antimagia."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Conjuros de Linaje",
+					"entries": [
+						"Aprendes conjuros extra a ciertos niveles según la tabla. Cuentan como conjuros de Hechicero, pero no para la cantidad que puedas preparar. Cada vez que ganes un lv en esta clase, puedes reemplazar cualquier conjuro de este rasgo por un conjuro de Encantamiento o Adivinación de las listas de Hechicero, Mago o Brujo.",
+						{
+							"type": "table",
+							"colLabels": [
+								"Nivel",
+								"Conjuros"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"1",
+									"{@spell Dispersal|GdR}, {@spell Animal Friendship|PHB}"
+								],
+								[
+									"3",
+									"{@spell Spike Growth|PHB}, {@spell Pass without Trace|PHB|Pass w/o trace}"
+								],
+								[
+									"5",
+									"{@spell Migración|GPNM}, {@spell Conjure Animals|PHB|Conjurar Animales}"
+								],
+								[
+									"7",
+									"{@spell Conjure Woodland Beings|PHB}, {@spell Guardian of Nature|XGE}"
+								],
+								[
+									"9",
+									"{@spell Dream|PHB}, {@spell Tree Stride|PHB}"
+								]
+							]
+						}
+					]
+				}
+			],
+			"className": "Sorcerer",
+			"classSource": "PHB",
+			"subclassShortName": "Archifey",
+			"subclassSource": "Himo",
+			"level": 1
+		},
+		{
+			"name": "Paso Fey",
+			"source": "Himo",
+			"entries": [
+				"Como acción puedes gastar 1 punto de metamagia para teletransportarte a un punto que puedas ver a 120 ft. Puedes llevar un número de criaturas voluntarias contigo igual a tu BC que estén a 10 ft de ti."
+			],
+			"className": "Sorcerer",
+			"classSource": "PHB",
+			"subclassShortName": "Archifey",
+			"subclassSource": "Himo",
+			"level": 6
+		},
+		{
+			"name": "Letargo de Cuento",
+			"source": "Himo",
+			"entries": [
+				"Cuando al menos una criatura esté charmeada por ti a 90 ft de ti o menos, puedes usar tu acción y 1 punto de metamagia por cada criatura para ponerlas bajo los efectos de {@spell Sleep}. Las criaturas dejan de estar charmeadas."
+			],
+			"className": "Sorcerer",
+			"classSource": "PHB",
+			"subclassShortName": "Archifey",
+			"subclassSource": "Himo",
+			"level": 14
+		},
+		{
+			"name": "Manto de Majestad",
+			"source": "Himo",
+			"entries": [
+				"Una vez al día, como bonus, entras en un estado de majestuosidad y liderazgo que abruma a tus enemigos. Cuando entres en este estado, y como bonus en cada uno de tus turnos hasta pasado un minuto o hasta que te incapaciten, una criatura de tu elección a 90 ft de ti salva Wisdom sobre tu CD de conjuros. Con un fallo la criatura está charmeada por ti hasta el final de tu próximo turno y usa su reacción para arrodillarse ante ti (prone). No puedes charmear a una criatura que ya está charmeada por ti."
+			],
+			"className": "Sorcerer",
+			"classSource": "PHB",
+			"subclassShortName": "Archifey",
+			"subclassSource": "Himo",
+			"level": 18
+		},
+		{
+			"name": "Hechicero Titiritero (o Demeri)",
+			"source": "Himo",
+			"entries": [
+				"En el lejano mundo de Adarak, una antigua orden de Enanos creó la magia del títere, por la cual eran capaces de convertir elementos de la zona en golems de asedio. Ahora, con esos conocimientos desaparecidos en las profundidades de Helder Wrenn, la magia Demeri resurge en otras tierras y en otros mundos gracias a una extraña influencia que pocos conocen. Los Demeri han vuelto, y con cada uno de ellos, un enorme ejército de golems imparables.",
+				{
+					"type": "entries",
+					"name": "Pulso de Materia",
+					"entries": [
+						"Eres capaz de animar un objeto tiny lo justo como para propulsarlo a altas velocidades. Como acción, escoge un objeto tiny a 5 ft de ti que nadie lleve equipado y que no esté asegurado y haz un spell attack contra un objetivo a 60 ft de ti. El DM decide el tipo de daño y el efecto del ataque como si fuera un arma improvisada con la que eres competente (si arroja un bote de tinta, a juicio del DM el objetivo podría quedar cegado). El objeto y el objetivo reciben 1d6 + tu modificador de Carisma. A juicio del DM el objeto se rompe.",
+						"Al nivel 6 puedes usar tu acción para falcar un objeto al suelo siguiendo los requisitos de este rasgo. Hasta el inicio de tu próximo turno el objeto se vuelve inamovible sobre tu CD de conjuros. Además, ahora puedes afectar a objetos pequeños, que harán 2d6 de ser arrojados. A lv10 el tamaño del objeto con el que puedes usar este rasgo pasa a ser mediano y pasa a hacer 3d6, pero el rango se reduce a la mitad para arrojar objetos de ese tamaño. El objetivo del ataque salva fuerza sobre la CD de conjuros o cae prone y es empujado 10 ft.",
+						"El daño de este ataque no es mágico si el objeto no lo era ya de antes."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Conjuros de Linaje",
+					"entries": [
+						"Aprendes conjuros extra a ciertos niveles según la tabla. Cuentan como conjuros de Hechicero, pero no para la cantidad que puedas preparar.",
+						{
+							"type": "table",
+							"colLabels": [
+								"Nivel",
+								"Conjuros"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"1",
+									"{@spell Banerjee's Undead Minion|GPNM}, {@spell Earth Tremor|XGE}"
+								],
+								[
+									"3",
+									"{@spell Hold Person|PHB}, {@spell Dust Devil|XGE}"
+								],
+								[
+									"5",
+									"{@spell Erupting Earth|XGE}, {@spell Tiny Servant|XGE}"
+								],
+								[
+									"7",
+									"{@spell Conjure Minor Elementals|PHB}, {@spell Control Water|PHB}"
+								],
+								[
+									"9",
+									"{@spell Conjure Elemental|PHB|Conjure Elementals}, {@spell Animate Objects|PHB}*"
+								]
+							]
+						},
+						"*Este conjuro lo tienes preparado desde lv6 (ver trait terreno animado)"
+					]
+				}
+			],
+			"className": "Sorcerer",
+			"classSource": "PHB",
+			"subclassShortName": "Titiritero",
+			"subclassSource": "Himo",
+			"level": 1
+		},
+		{
+			"name": "Terreno Animado",
+			"source": "Himo",
+			"entries": [
+				"Tienes siempre preparado el conjuro {@spell Animate Objects} y puedes castearlo centrándote como objetivo en elementos de la naturaleza, como charcos de agua o barro, rocas, troncos caídos, etc. Al hacerlo, en vez de gastar slot de conjuro, puedes gastar metamagia en función de la cantidad y el tamaño:",
+				{
+					"type": "table",
+					"colLabels": [
+						"Tamaño",
+						"Tiny",
+						"Small",
+						"Medium",
+						"Large",
+						"Huge"
+					],
+					"colStyles": [
+						"col-2",
+						"col-2 text-center",
+						"col-2 text-center",
+						"col-2 text-center",
+						"col-2 text-center",
+						"col-2 text-center"
+					],
+					"rows": [
+						[
+							"Coste",
+							"1",
+							"2",
+							"4",
+							"8",
+							"16"
+						]
+					]
+				},
+				"Antes de lv 9 solo puedes castear este conjuro de esta forma y gastas metamagia para cada objetivo individualmente (aunque no hay restricción de máximo, como sí la hay en el conjuro). A partir de lv9 puedes castear este conjuro con normalidad o seguir casteándolo de esta forma. A prtir de lv9, si tienes menos objetos animados activos en total que el máximo base del conjuro (10), no requiere concentración."
+			],
+			"className": "Sorcerer",
+			"classSource": "PHB",
+			"subclassShortName": "Titiritero",
+			"subclassSource": "Himo",
+			"level": 6
+		},
+		{
+			"name": "Invocador Poderoso",
+			"source": "Himo",
+			"entries": [
+				"Cuando invoques al menos una criatura, puedes gastar puntos de metamagia extra para darles HPT. Ganan 10 HPT por cada punto que decidas gastar de esta forma."
+			],
+			"className": "Sorcerer",
+			"classSource": "PHB",
+			"subclassShortName": "Titiritero",
+			"subclassSource": "Himo",
+			"level": 14
+		},
+		{
+			"name": "Ejército Doble",
+			"source": "Himo",
+			"entries": [
+				"Cuando castees un conjuro que invoque a una criatura, como parte de la misma acción puedes gastar un número de puntos de metamagia iguales al nivel del conjuro y castearlo dos veces. Cuando lo hagas, te concentras para los dos conjuros a la vez y tienes desventaja en salvaciones de concentración."
+			],
+			"className": "Sorcerer",
+			"classSource": "PHB",
+			"subclassShortName": "Titiritero",
 			"subclassSource": "Himo",
 			"level": 18
 		},

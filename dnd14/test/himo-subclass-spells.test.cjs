@@ -20,6 +20,8 @@ const expectedCounts = new Map([
 	["Paladin|Hishna", 10],
 	["Paladin|Pluma", 10],
 	["Sorcerer|Vampírico", 10],
+	["Sorcerer|Archifey", 10],
+	["Sorcerer|Titiritero", 10],
 	["Warlock|Parásito", 10],
 	["Warlock|Quori", 10],
 	["Warlock|Archimago", 10],
@@ -79,6 +81,18 @@ for (const [key, expectedCount] of expectedCounts) {
 	}
 }
 
+for (const shortName of ["Archifey", "Titiritero"]) {
+	const origin = classData.subclass.find(it => it.className === "Sorcerer" && it.shortName === shortName);
+	assert.equal(origin.source, "Himo");
+	assert.equal(origin.classSource, "PHB");
+	const features = classData.subclassFeature.filter(it => it.className === "Sorcerer" && it.subclassShortName === shortName);
+	assert.deepEqual(features.map(it => it.level), [1, 6, 14, 18]);
+	assert.deepEqual(origin.subclassFeatures, features.map(it => `${it.name}|Sorcerer||${shortName}|Himo|${it.level}`));
+}
+const puppeteer = classData.subclass.find(it => it.className === "Sorcerer" && it.shortName === "Titiritero");
+assert.deepEqual(puppeteer.additionalSpells[0].prepared, {"6": ["Animate Objects|PHB"]});
+assert.ok(!Object.values(puppeteer.additionalSpells[0].known).flat().includes("Animate Objects|PHB"));
+
 const wildPaladin = classData.subclass.find(it => it.className === "Paladin" && it.shortName === "Salvaje");
 assert.deepEqual(getSpellUids(wildPaladin), [
 	"Hunter's Mark|PHB", "Animal Friendship|PHB", "Animal Messenger|PHB", "Beast Sense|PHB", "Conjure Animals|PHB",
@@ -93,4 +107,4 @@ const necromancySpells = Object.values(spellIndex)
 assert.equal(necromancySpells.length, 56);
 for (const spell of necromancySpells) assert.equal(getLookupSubclass(spell.name, spell.source, lich)?.name, "Lich", `${spell.name} should be indexed for Lich.`);
 
-console.log("PASS: 17 Himo subclasses expose their spell filters, including all necromancy for Lich.");
+console.log("PASS: Himo subclasses expose their spell filters, including both Sorcerer origins and all necromancy for Lich.");
