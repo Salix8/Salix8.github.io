@@ -141,7 +141,9 @@
         "Study Versatility|Alquimista|Himo|4|Himo",
         "Invocación Débil|Alquimista|Himo|5|Himo",
         "Especialización|Alquimista|Himo|5|Himo",
-        "Recolector Filosofal-Ritual de Quimerización|Alquimista|Himo|6|Himo",
+        "Recolector Filosofal|Alquimista|Himo|6|Himo",
+        "Ritual de Quimerización|Alquimista|Himo|6|Himo",
+        "Quimeras Rápidas|Alquimista|Himo|6|Himo",
         "Mejora de la Piedra|Alquimista|Himo|7|Himo",
         "Ability Score Improvement|Alquimista|Himo|8|Himo",
         "Especialización|Alquimista|Himo|9|Himo",
@@ -288,79 +290,79 @@
       "level": 5
     },
     {
-      "name": "Recolector Filosofal-Ritual de Quimerización",
+      "name": "Recolector Filosofal",
       "source": "Himo",
       "entries": [
+        "Puedes gastar 1 PF en realizar un ritual de un minuto para dividir un objeto de 5 a 10 pies cuadrados en elementos primarios, adoptando con cada uno una forma de veta, fardo o lingote para su posterior utilización. A juicio del DM, puedes obtener componentes para pociones según la cantidad de cada material. Es posible, y probable, que no todos los materiales puedan utilizarse."
+      ],
+      "className": "Alquimista",
+      "classSource": "Himo",
+      "level": 6
+    },
+    {
+      "name": "Ritual de Quimerización",
+      "source": "Himo",
+      "entries": [
+        "A lv6 tienes experiencia y estudios suficientes para seguir los pasos de otros alquimistas. A juicio del DM, puedes hacer un ritual de 8 horas para crear una quimera que no puede superar el CR 5. Tras esto, deberá ser enterrada en heces de caballo durante 40 días. Entonces, se levantará. El DM estima el límite de criaturas que puedes hacer.",
+        "Esta criatura es un constructo a efectos mecánicos, por lo que no podrá curarse ni revivirse mágicamente. No podrá recuperar HP al ser objetivo de Mending, pero sí lo hará al ser objetivo de Curar Heridas y Regenerar exclusivamente (a menos que un rasgo especifique lo contrario). También puede ser objetivo de Spare the Dying."
+      ],
+      "className": "Alquimista",
+      "classSource": "Himo",
+      "level": 6
+    },
+    {
+      "name": "Quimeras Rápidas",
+      "source": "Himo",
+      "entries": [
+        "También aprendes a hacer unas pocas quimeras con rituales ligeramente distintos. Para estas necesitas ingredientes específicos y un ritual de 1 hora. Una vez acabado, la quimera debe reposar 24 horas dentro del atanor. Tú decides la skin de la criatura a la hora de recolectar los ingredientes y juntarlos en el proceso de creación, pero usan una ficha base que no puedes modificar. Una vez una de estas quimeras muere, puedes rescatar solo 2 de los ingredientes, y nunca podrán ser las pociones implicadas en su creación. Estas son las quimeras rápidas que puedes hacer:",
         {
-          "type": "entries",
-          "name": "Recolector Filosofal",
-          "entries": [
-            "Puedes gastar 1 PF en realizar un ritual de un minuto para dividir un objeto de 5 a 10 pies cuadrados en elementos primarios, adoptando con cada uno una forma de veta, fardo o lingote para su posterior utilización. A juicio del DM, puedes obtener componentes para pociones según la cantidad de cada material. Es posible, y probable, que no todos los materiales puedan utilizarse."
-          ]
-        },
-        {
-          "type": "entries",
-          "name": "Ritual de Quimerización",
-          "entries": [
-            "A lv6 tienes experiencia y estudios suficientes para seguir los pasos de otros alquimistas. A juicio del DM, puedes hacer un ritual de 8 horas para crear una quimera que no puede superar el CR 5. Tras esto, deberá ser enterrada en heces de caballo durante 40 días. Entonces, se levantará. El DM estima el límite de criaturas que puedes hacer.",
-            "Esta criatura es un constructo a efectos mecánicos, por lo que no podrá curarse ni revivirse mágicamente. No podrá recuperar HP al ser objetivo de Mending, pero sí lo hará al ser objetivo de Curar Heridas y Regenerar exclusivamente (a menos que un rasgo especifique lo contrario). También puede ser objetivo de Spare the Dying."
-          ]
-        },
-        {
-          "type": "entries",
-          "name": "Quimeras Rápidas",
-          "entries": [
-            "También aprendes a hacer unas pocas quimeras con rituales ligeramente distintos. Para estas necesitas ingredientes específicos y un ritual de 1 hora. Una vez acabado, la quimera debe reposar 24 horas dentro del atanor. Tú decides la skin de la criatura a la hora de recolectar los ingredientes y juntarlos en el proceso de creación, pero usan una ficha base que no puedes modificar. Una vez una de estas quimeras muere, puedes rescatar solo 2 de los ingredientes, y nunca podrán ser las pociones implicadas en su creación. Estas son las quimeras rápidas que puedes hacer:",
+          "type": "list",
+          "items": [
+            "{@creature Inkling Mascot|SCC}: Necesitas 1 litro de tinta, 1 componente de cualquier tipo de slime y 1 {@optfeature Elixir curativo|Himo|Elixir Curativo}.",
+            "{@creature Pest Mascot|SCC}: Un insecto de hasta 30 cm, sangre de cualquier criatura con regeneración y 1 {@optfeature Elixir curativo|Himo|Elixir Curativo}",
+            "Skitterling: Un mamífero pequeño, alas de una criatura pequeña y 2 {@optfeature Frasco de Veneno|Himo|Frascos de Veneno}",
+            "Garroter Crab: Un crustáceo pequeño, 1 {@optfeature Elixir curativo|Himo|Elixir Curativo} y 1 {@optfeature Vapores del Nirvana|Himo}",
+            "{@creature Wynling|JttRC}: Un mamífero tiny, alas de una criatura tiny o pequeña y dos pociones, una de {@optfeature Cubierta de Invisibilidad|Himo|invisibilidad} y otra de {@optfeature Frasco de Velocidad|Himo|velocidad}.",
+            "{@creature Flumph|MM}: Un cerebro de una criatura con telepatía, tentáculos, un cuerpo pequeño (opcional) y dos pociones: una {@optfeature Bomba Fétida Lv1|Himo|bomba fétida} y una {@optfeature Cubeta de Ácido|Himo|cubeta de ácido}.",
+            "Morph: Baba de mímico (1 componente), poción de cieno transmutante y {@optfeature Elixir curativo|Himo|elixir curativo}.",
             {
-              "type": "list",
-              "items": [
-                "{@creature Inkling Mascot|SCC}: Necesitas 1 litro de tinta, 1 componente de cualquier tipo de slime y 1 {@optfeature Elixir curativo|Himo|Elixir Curativo}.",
-                "{@creature Pest Mascot|SCC}: Un insecto de hasta 30 cm, sangre de cualquier criatura con regeneración y 1 {@optfeature Elixir curativo|Himo|Elixir Curativo}",
-                "Skitterling: Un mamífero pequeño, alas de una criatura pequeña y 2 {@optfeature Frasco de Veneno|Himo|Frascos de Veneno}",
-                "Garroter Crab: Un crustáceo pequeño, 1 {@optfeature Elixir curativo|Himo|Elixir Curativo} y 1 {@optfeature Vapores del Nirvana|Himo}",
-                "{@creature Wynling|JttRC}: Un mamífero tiny, alas de una criatura tiny o pequeña y dos pociones, una de {@optfeature Cubierta de Invisibilidad|Himo|invisibilidad} y otra de {@optfeature Frasco de Velocidad|Himo|velocidad}.",
-                "{@creature Flumph|MM}: Un cerebro de una criatura con telepatía, tentáculos, un cuerpo pequeño (opcional) y dos pociones: una {@optfeature Bomba Fétida Lv1|Himo|bomba fétida} y una {@optfeature Cubeta de Ácido|Himo|cubeta de ácido}.",
-                "Morph: Baba de mímico (1 componente), poción de cieno transmutante y {@optfeature Elixir curativo|Himo|elixir curativo}.",
+              "type": "item",
+              "name": "Mephit (ahora son oblex)",
+              "entries": [
+                "Una joya por valor de 50 GP y una poti para el tipo de Mephit. Ahora los mephits son slimes:",
                 {
-                  "type": "item",
-                  "name": "Mephit (ahora son oblex)",
-                  "entries": [
-                    "Una joya por valor de 50 GP y una poti para el tipo de Mephit. Ahora los mephits son slimes:",
-                    {
-                      "type": "list",
-                      "items": [
-                        "Barro →  {@optfeature Poción de Fango|Himo}",
-                        "Humo →  {@optfeature Bomba de Humo|Himo}",
-                        "Vapor →  {@optfeature Proyectil Efervescente|Himo}",
-                        "Polvo →  {@optfeature Fango cegador|Himo}",
-                        "Magma →  {@optfeature Aceite Alquímico|Himo}",
-                        "Hielo →  {@optfeature Bomba de Escarcha|Himo|Bomba de Escarcha}",
-                        "Slime →  {@optfeature Cubeta de Ácido|Himo|cubeta de ácido}"
-                      ]
-                    }
+                  "type": "list",
+                  "items": [
+                    "Barro →  {@optfeature Poción de Fango|Himo}",
+                    "Humo →  {@optfeature Bomba de Humo|Himo}",
+                    "Vapor →  {@optfeature Proyectil Efervescente|Himo}",
+                    "Polvo →  {@optfeature Fango cegador|Himo}",
+                    "Magma →  {@optfeature Aceite Alquímico|Himo}",
+                    "Hielo →  {@optfeature Bomba de Escarcha|Himo|Bomba de Escarcha}",
+                    "Slime →  {@optfeature Cubeta de Ácido|Himo|cubeta de ácido}"
                   ]
-                },
-                "{@creature Spiderfrog|MGELFT}: Una rana, una araña y un Elixir de Cuarción",
-                "Plant Familiar: Planta tiny o small, un {@optfeature Antídoto|Himo} y un {@optfeature Vial de Crecimiento|Himo}",
-                "{@creature Darkmantle|MM}: Un cefalópodo, tinta, sistema auditivo de algo con ecolocalización y una {@optfeature Bomba de Humo|Himo|bomba de humo}",
-                "{@creature Gazer|VGM}: 4 ojos de beholder (de la familia), un cráneo, unas cuerdas vocales de algo capaz de hablar (puede venir incluido en el cráneo) y un {@optfeature Aliento químico|Himo|Aliento Químico}.",
-                {
-                  "type": "item",
-                  "name": "Lantern Dragonette (modificado)",
-                  "entries": [
-                    "Un reptil tiny, alas de criatura tiny o small y una {@optfeature Poción Luminiscente|Himo}",
-                    {
-                      "type": "list",
-                      "items": [
-                        "Modificaciones: El fire breath tiene recarga de 5-6.",
-                        "Debe alimentarse de cosas bioluminiscente."
-                      ]
-                    }
-                  ]
-                },
-                "{@creature Zorbo|ToA}: Un mamífero pequeño, cuatro componentes: uno de polvo de hueso, otro de serrín, otro mineral y uno que puede ser animal (de una criatura con magic resistance) o mineral (plomo). También hará falta una poción de {@optfeature Hierro Líquido|Himo}."
+                }
               ]
-            }
+            },
+            "{@creature Spiderfrog|MGELFT}: Una rana, una araña y un Elixir de Cuarción",
+            "Plant Familiar: Planta tiny o small, un {@optfeature Antídoto|Himo} y un {@optfeature Vial de Crecimiento|Himo}",
+            "{@creature Darkmantle|MM}: Un cefalópodo, tinta, sistema auditivo de algo con ecolocalización y una {@optfeature Bomba de Humo|Himo|bomba de humo}",
+            "{@creature Gazer|VGM}: 4 ojos de beholder (de la familia), un cráneo, unas cuerdas vocales de algo capaz de hablar (puede venir incluido en el cráneo) y un {@optfeature Aliento químico|Himo|Aliento Químico}.",
+            {
+              "type": "item",
+              "name": "Lantern Dragonette (modificado)",
+              "entries": [
+                "Un reptil tiny, alas de criatura tiny o small y una {@optfeature Poción Luminiscente|Himo}",
+                {
+                  "type": "list",
+                  "items": [
+                    "Modificaciones: El fire breath tiene recarga de 5-6.",
+                    "Debe alimentarse de cosas bioluminiscente."
+                  ]
+                }
+              ]
+            },
+            "{@creature Zorbo|ToA}: Un mamífero pequeño, cuatro componentes: uno de polvo de hueso, otro de serrín, otro mineral y uno que puede ser animal (de una criatura con magic resistance) o mineral (plomo). También hará falta una poción de {@optfeature Hierro Líquido|Himo}."
           ]
         }
       ],
