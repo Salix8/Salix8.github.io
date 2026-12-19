@@ -5,10 +5,17 @@ const path = require("node:path");
 const root = path.resolve(__dirname, "..");
 const index = JSON.parse(fs.readFileSync(path.join(root, "data", "class", "index.json"), "utf8"));
 const data = JSON.parse(fs.readFileSync(path.join(root, "data", "class", "class-guardian.json"), "utf8"));
-const guardian = data.class.find(it => it.name === "Guardián" && it.source === "Himo");
+const source = "HMBA";
+const guardian = data.class.find(it => it.name === "Guardián" && it.source === source);
 
 assert.equal(index.guardian, "class-guardian.json");
-assert.ok(guardian, "Guardián must be registered as a Himo class.");
+assert.ok(guardian, "Guardián must be registered under Homebrew Adquirido.");
+assert.ok(data.classFeature.every(it => it.source === source && it.classSource === source));
+assert.ok(data.subclassFeature.every(it => it.source === source && it.classSource === source && it.subclassSource === source));
+for (const uid of guardian.classFeatures) {
+	const [name, className, classSource, level, featureSource] = uid.split("|");
+	assert.ok(data.classFeature.some(it => it.name === name && it.className === className && it.classSource === classSource && it.level === Number(level) && it.source === featureSource), `Missing ${uid}.`);
+}
 assert.deepEqual(guardian.hd, {number: 1, faces: 12});
 assert.deepEqual(guardian.proficiency, ["con", "cha"]);
 assert.deepEqual(guardian.multiclassing.requirements, {con: 13, cha: 13});
@@ -34,8 +41,13 @@ assert.equal(data.subclass.length, 5);
 const expectedSubclasses = ["Heraldo Místico", "Juramentado", "Warden", "Renegado", "Wyrmguard"];
 assert.deepEqual(data.subclass.map(it => it.name), expectedSubclasses);
 for (const subclass of data.subclass) {
-	assert.equal(subclass.source, "Himo");
+	assert.equal(subclass.source, source);
+	assert.equal(subclass.classSource, source);
 	assert.deepEqual(subclass.subclassFeatures.map(it => Number(it.split("|").at(-2))), [3, 6, 13, 18]);
+	for (const uid of subclass.subclassFeatures) {
+		const [name, className, classSource, shortName, subclassSource, level, featureSource] = uid.split("|");
+		assert.ok(data.subclassFeature.some(it => it.name === name && it.className === className && it.classSource === classSource && it.subclassShortName === shortName && it.subclassSource === subclassSource && it.level === Number(level) && it.source === featureSource), `Missing ${uid}.`);
+	}
 }
 
 const herald = data.subclass.find(it => it.name === "Heraldo Místico");
@@ -48,15 +60,16 @@ assert.ok(herald.subclassSpells.some(it => it.name === "Guidance" && it.source =
 assert.ok(herald.subclassSpells.some(it => it.filter?.class?.name === "Bard"));
 
 const search = JSON.parse(fs.readFileSync(path.join(root, "search", "index.json"), "utf8"));
-const himoSourceId = search.m.s.Himo;
+const sourceId = search.m.s[source];
+assert.notEqual(sourceId, undefined);
 const normalize = value => value.normalize("NFD").replace(/\p{Diacritic}/gu, "");
-assert.ok(search.x.some(it => normalize(it.n) === "Guardian" && it.s === himoSourceId));
-for (const subclass of expectedSubclasses) assert.ok(search.x.some(it => normalize(it.n) === `${normalize(subclass)} (Guardian)` && it.s === himoSourceId), `Missing search entry for ${subclass}.`);
+assert.deepEqual(search.x.filter(it => normalize(it.n) === "Guardian").map(it => it.s), [sourceId]);
+for (const subclass of expectedSubclasses) assert.ok(search.x.some(it => normalize(it.n) === `${normalize(subclass)} (Guardian)` && it.s === sourceId), `Missing search entry for ${subclass}.`);
 
 const spellLookup = JSON.parse(fs.readFileSync(path.join(root, "data", "generated", "gendata-spell-source-lookup.json"), "utf8"));
 for (const spellName of ["guidance", "healing word"]) {
 	assert.equal(
-		spellLookup.phb[spellName]?.subclass?.Himo?.["Guardián"]?.Himo?.["Heraldo Místico"]?.name,
+		spellLookup.phb[spellName]?.subclass?.[source]?.["Guardián"]?.[source]?.["Heraldo Místico"]?.name,
 		"Heraldo Místico",
 		`${spellName} must be linked to Heraldo Místico.`,
 	);

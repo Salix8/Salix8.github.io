@@ -19952,7 +19952,31 @@
 			],
 			"toolProficiencies": [
 				{
-					"herbalism kit": true
+					"healer's kit|phb": true,
+					"choose": {
+						"from": [
+							"herbalism kit",
+							"alchemist's supplies"
+						]
+					}
+				}
+			],
+			"startingEquipment": [
+				{
+					"_": [
+						"traveler's clothes|phb",
+						"healer's kit|phb",
+						{
+							"special": "el kit de herboristería o los suministros de alquimista elegidos"
+						},
+						{
+							"special": "un libro de medicina"
+						},
+						{
+							"item": "pouch|phb",
+							"containsValue": 1500
+						}
+					]
 				}
 			],
 			"entries": [
@@ -19962,26 +19986,98 @@
 					"items": [
 						{
 							"type": "item",
-							"name": "Skill Proficiencies",
-							"entry": "{@skill Medicine}, {@skill Nature} (variante Chamán: {@skill Deception} en vez de {@skill Nature})"
+							"name": "Skill Proficiencies:",
+							"entry": "{@skill Medicine}, {@skill Nature}"
 						},
 						{
 							"type": "item",
-							"name": "Tool Proficiencies",
-							"entry": "{@item healer's kit|phb}, {@item Herbalism Kit|PHB} o {@item Alchemist's Supplies|PHB}"
+							"name": "Tool Proficiencies:",
+							"entry": "{@item healer's kit|phb|botiquín} y, a elegir, {@item herbalism kit|phb|kit de herboristería} o {@item alchemist's supplies|phb|suministros de alquimista}"
 						},
 						{
 							"type": "item",
-							"name": "Equipment",
-							"entry": "Botiquín, vendas, bisturí, tijeras quirúrgicas, alcohol antiséptico, 3 hierbas analgésicas, 3 hierbas energéticas, aguja, 5 pies de hilo, sierra pequeña, una muda de viaje, kit elegido, libro de medicina y una {@item pouch|phb} con 15 po"
+							"name": "Equipment:",
+							"entry": "Una {@item traveler's clothes|phb|muda de viaje}, {@item healer's kit|phb|botiquín}, el kit elegido, un libro de medicina y una {@item pouch|phb|bolsa} con 15 po."
 						}
 					]
 				},
 				{
-					"name": "Feature: Atención Médica",
+					"name": "Feature: Médico errante",
 					"type": "entries",
 					"entries": [
-						"Las hierbas analgésicas anulan el dolor, pero no el daño, durante operaciones. Las energéticas reaniman con 3 puntos de golpe si superas {@skill Medicine} CD 10. Cada una tiene tres usos y puede reponerse en tiendas."
+						"Puedes ganarte la vida como sanador o cirujano en una población y mantener un estilo de vida cómodo. Las criaturas a las que cures te reconocerán como a un héroe y serán amistosas hacia ti."
+					],
+					"data": {
+						"isFeature": true
+					}
+				}
+			]
+		},
+		{
+			"name": "Médico (Chamán)",
+			"source": "Himo",
+			"skillProficiencies": [
+				{
+					"medicine": true,
+					"deception": true
+				}
+			],
+			"toolProficiencies": [
+				{
+					"healer's kit|phb": true,
+					"choose": {
+						"from": [
+							"herbalism kit",
+							"alchemist's supplies"
+						]
+					}
+				}
+			],
+			"startingEquipment": [
+				{
+					"_": [
+						"traveler's clothes|phb",
+						"healer's kit|phb",
+						{
+							"special": "el kit de herboristería o los suministros de alquimista elegidos"
+						},
+						{
+							"special": "un libro de medicina"
+						},
+						{
+							"item": "pouch|phb",
+							"containsValue": 1500
+						}
+					]
+				}
+			],
+			"entries": [
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"type": "item",
+							"name": "Skill Proficiencies:",
+							"entry": "{@skill Medicine}, {@skill Deception}"
+						},
+						{
+							"type": "item",
+							"name": "Tool Proficiencies:",
+							"entry": "{@item healer's kit|phb|botiquín} y, a elegir, {@item herbalism kit|phb|kit de herboristería} o {@item alchemist's supplies|phb|suministros de alquimista}"
+						},
+						{
+							"type": "item",
+							"name": "Equipment:",
+							"entry": "Una {@item traveler's clothes|phb|muda de viaje}, {@item healer's kit|phb|botiquín}, el kit elegido, un libro de medicina y una {@item pouch|phb|bolsa} con 15 po."
+						}
+					]
+				},
+				{
+					"name": "Feature: Sanador de Palabra",
+					"type": "entries",
+					"entries": [
+						"Puedes oficiar curaciones falsas o fraudulentas a cambio de menos dinero de lo habitual, sin perder protección legal al respecto. Poca gente cuestionará tus decisiones médicas, por poco fiables que sean."
 					],
 					"data": {
 						"isFeature": true
@@ -20008,6 +20104,19 @@
 					"sylvan": true
 				}
 			],
+			"startingEquipment": [
+				{
+					"_": [
+						"herbalism kit|phb",
+						{
+							"special": "un brazalete hecho con tallos escarlata de Diente de Hada"
+						},
+						{
+							"special": "una muda limpia de telas naturales"
+						}
+					]
+				}
+			],
 			"entries": [
 				{
 					"type": "list",
@@ -20015,31 +20124,31 @@
 					"items": [
 						{
 							"type": "item",
-							"name": "Skill Proficiencies",
+							"name": "Skill Proficiencies:",
 							"entry": "{@skill Investigation}, {@skill Nature}"
 						},
 						{
 							"type": "item",
-							"name": "Tool Proficiencies",
-							"entry": "{@item herbalism kit|phb}"
+							"name": "Tool Proficiencies:",
+							"entry": "{@item herbalism kit|phb|kit de herboristería}"
 						},
 						{
 							"type": "item",
-							"name": "Languages",
-							"entry": "{@language Sylvan}"
+							"name": "Languages:",
+							"entry": "{@language Sylvan|PHB|Silvano}"
 						},
 						{
 							"type": "item",
-							"name": "Equipment",
-							"entry": "Kit de herboristería, brazalete de tallos escarlata de Diente de Hada y una muda limpia de telas naturales"
+							"name": "Equipment:",
+							"entry": "{@item herbalism kit|phb|kit de herboristería}, un brazalete hecho con tallos escarlata de Diente de Hada y una muda limpia de telas naturales, como algodón o seda."
 						}
 					]
 				},
 				{
-					"name": "Feature: Heredero Feérico",
+					"name": "Feature: Conexión con las hadas",
 					"type": "entries",
 					"entries": [
-						"Tu crianza entre las hadas te concede vínculos y reconocimiento entre quienes conocen sus costumbres."
+						"Las hadas reconocen tus gestos y tu conocimiento de las costumbres de los fey, y te consideran uno de los suyos. Por ello, tienden a ser amistosas hacia ti y acuden en tu ayuda si te pierdes o necesitas ayuda en sus tierras."
 					],
 					"data": {
 						"isFeature": true
@@ -20056,6 +20165,26 @@
 					"stealth": true
 				}
 			],
+			"toolProficiencies": [
+				{
+					"kit de purificación de toxinas|Himo": true,
+					"herramientas de cazador|Himo": true
+				}
+			],
+			"startingEquipment": [
+				{
+					"_": [
+						{
+							"special": "una mascota que respire bajo el agua y sea una bestia de VD 1/4 o inferior"
+						},
+						"kit de purificación de toxinas|Himo",
+						"herramientas de cazador|Himo",
+						{
+							"special": "una linterna de ojo de buey alimentada por algas bioluminiscentes"
+						}
+					]
+				}
+			],
 			"entries": [
 				{
 					"type": "list",
@@ -20063,21 +20192,89 @@
 					"items": [
 						{
 							"type": "item",
-							"name": "Skill Proficiencies",
+							"name": "Skill Proficiencies:",
 							"entry": "{@skill Intimidation}, {@skill Stealth}"
 						},
 						{
 							"type": "item",
-							"name": "Equipment",
-							"entry": "Red de caza, equipo de purificación de peces tóxicos y una fuente de luz"
+							"name": "Tool Proficiencies:",
+							"entry": "{@item Kit de Purificación de Toxinas|Himo|kit de purificación de toxinas} y {@item Herramientas de Cazador|Himo|herramientas de cazador}"
+						},
+						{
+							"type": "item",
+							"name": "Equipment:",
+							"entry": "Una mascota capaz de respirar bajo el agua, que debe ser una bestia de VD 1/4 o inferior, un {@item Kit de Purificación de Toxinas|Himo|kit de purificación de toxinas}, {@item Herramientas de Cazador|Himo|herramientas de cazador} y una {@item bullseye lantern|phb|linterna de ojo de buey} que funciona con algas bioluminiscentes en lugar de fuego."
 						}
 					]
 				},
 				{
-					"name": "Feature: Compañero Abisal",
+					"name": "Feature: Trampero acuático",
 					"type": "entries",
 					"entries": [
-						"Puedes escoger una mascota que respire agua y sea una bestia de VD 1/4 o inferior."
+						"Puedes alimentarte a ti y hasta a 10 criaturas con una tarde de caza bajo el agua. Las civilizaciones acuáticas podrían contactarte para cazar criaturas mayores que aterrorizan sus aldeas."
+					],
+					"data": {
+						"isFeature": true
+					}
+				}
+			]
+		},
+		{
+			"name": "Purificador de Presas",
+			"source": "Himo",
+			"skillProficiencies": [
+				{
+					"medicine": true,
+					"stealth": true
+				}
+			],
+			"toolProficiencies": [
+				{
+					"kit de purificación de toxinas|Himo": true,
+					"herramientas de cazador|Himo": true
+				}
+			],
+			"startingEquipment": [
+				{
+					"_": [
+						{
+							"item": "antitoxin (vial)|phb",
+							"quantity": 2
+						},
+						"kit de purificación de toxinas|Himo",
+						"herramientas de cazador|Himo",
+						"hempen rope (50 feet)|phb",
+						"sack|phb"
+					]
+				}
+			],
+			"entries": [
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"type": "item",
+							"name": "Skill Proficiencies:",
+							"entry": "{@skill Medicine}, {@skill Stealth}"
+						},
+						{
+							"type": "item",
+							"name": "Tool Proficiencies:",
+							"entry": "{@item Kit de Purificación de Toxinas|Himo|kit de purificación de toxinas} y {@item Herramientas de Cazador|Himo|herramientas de cazador}"
+						},
+						{
+							"type": "item",
+							"name": "Equipment:",
+							"entry": "Dos {@item antitoxin (vial)|phb|antitoxinas}, un {@item Kit de Purificación de Toxinas|Himo|kit de purificación de toxinas}, {@item Herramientas de Cazador|Himo|herramientas de cazador}, 50 pies de {@item hempen rope (50 feet)|phb|cuerda} y un {@item sack|phb|saco de tela}."
+						}
+					]
+				},
+				{
+					"name": "Feature: Eje de caza",
+					"type": "entries",
+					"entries": [
+						"Tus dotes de purificación de presas son conocidas por todos los cazadores de la zona. Puedes vivir modestamente gracias a las presas que te traen otros cazadores y no tienes dificultad para vender tus propias presas en el mercado local."
 					],
 					"data": {
 						"isFeature": true
@@ -20104,9 +20301,33 @@
 					}
 				}
 			],
+			"toolProficiencies": [
+				{
+					"any": 1
+				}
+			],
 			"languageProficiencies": [
 				{
 					"anyExotic": 1
+				},
+				{
+					"anyRare": 1
+				}
+			],
+			"startingEquipment": [
+				{
+					"_": [
+						{
+							"special": "un kit, herramientas o set elegido"
+						},
+						{
+							"special": "una reliquia de tu pasado (baratija)"
+						},
+						"backpack|phb",
+						{
+							"special": "una bolsa para el cinturón con una insignia desconocida"
+						}
+					]
 				}
 			],
 			"entries": [
@@ -20116,23 +20337,23 @@
 					"items": [
 						{
 							"type": "item",
-							"name": "Skill Proficiencies",
-							"entry": "Dos a elegir entre {@skill History}, {@skill Survival}, {@skill Insight}, {@skill Religion}, {@skill Arcana}, {@skill Perception} o {@skill Investigation}"
+							"name": "Skill Proficiencies:",
+							"entry": "Dos a elegir entre {@skill History}, {@skill Survival}, {@skill Insight}, {@skill Religion}, {@skill Arcana}, {@skill Perception} e {@skill Investigation}"
 						},
 						{
 							"type": "item",
-							"name": "Tool Proficiencies",
-							"entry": "Un kit, herramientas o set a elección"
+							"name": "Tool Proficiencies:",
+							"entry": "Un kit, herramientas o set a tu elección"
 						},
 						{
 							"type": "item",
-							"name": "Languages",
+							"name": "Languages:",
 							"entry": "Un idioma exótico o muy poco común"
 						},
 						{
 							"type": "item",
-							"name": "Equipment",
-							"entry": "Kit, herramientas o set elegido, reliquia de tu pasado, mochila vacía y bolsa para cinturón con insignia desconocida"
+							"name": "Equipment:",
+							"entry": "Un kit, herramientas o set elegido, una reliquia de tu pasado (una baratija), una {@item backpack|phb|mochila} vacía y una {@item pouch|phb|bolsa para el cinturón} con una insignia desconocida."
 						}
 					]
 				},
@@ -20140,12 +20361,94 @@
 					"name": "Feature: Ecos del Pasado",
 					"type": "entries",
 					"entries": [
-						"A juicio del DM, pueden aparecer PNJ que te conozcan, lugares que reconozcas u objetos cuyo funcionamiento sepas. El DM puede darte información adicional relacionada con tu trasfondo.",
-						"Variante: el DM escoge tus competencias y herramientas sin decirte por qué las tienes; no conoces absolutamente nada de tu pasado."
+						"A juicio del DM, de vez en cuando puede aparecer un PNJ que te conozca, hostil o aliado, un lugar que reconozcas o algún objeto cuyo funcionamiento conozcas sin saber por qué. El DM puede darte información adicional sobre elementos de la campaña relacionados con tu trasfondo."
 					],
 					"data": {
 						"isFeature": true
 					}
+				}
+			]
+		},
+		{
+			"name": "Amnésico (Variante)",
+			"source": "Himo",
+			"skillProficiencies": [
+				{
+					"any": 2
+				}
+			],
+			"toolProficiencies": [
+				{
+					"any": 1
+				}
+			],
+			"languageProficiencies": [
+				{
+					"anyExotic": 1
+				},
+				{
+					"anyRare": 1
+				}
+			],
+			"startingEquipment": [
+				{
+					"_": [
+						{
+							"special": "un kit, herramientas o set elegido"
+						},
+						{
+							"special": "una reliquia de tu pasado (baratija)"
+						},
+						"backpack|phb",
+						{
+							"special": "una bolsa para el cinturón con una insignia desconocida"
+						}
+					]
+				}
+			],
+			"entries": [
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"type": "item",
+							"name": "Skill Proficiencies:",
+							"entry": "Dos habilidades elegidas por el DM de entre todas las habilidades"
+						},
+						{
+							"type": "item",
+							"name": "Tool Proficiencies:",
+							"entry": "Un kit, herramientas o set elegido por el DM"
+						},
+						{
+							"type": "item",
+							"name": "Languages:",
+							"entry": "Un idioma exótico o muy poco común"
+						},
+						{
+							"type": "item",
+							"name": "Equipment:",
+							"entry": "Un kit, herramientas o set elegido, una reliquia de tu pasado (una baratija), una {@item backpack|phb|mochila} vacía y una {@item pouch|phb|bolsa para el cinturón} con una insignia desconocida."
+						}
+					]
+				},
+				{
+					"name": "Feature: Ecos del Pasado",
+					"type": "entries",
+					"entries": [
+						"A juicio del DM, de vez en cuando puede aparecer un PNJ que te conozca, hostil o aliado, un lugar que reconozcas o algún objeto cuyo funcionamiento conozcas sin saber por qué. El DM puede darte información adicional sobre elementos de la campaña relacionados con tu trasfondo."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"type": "entries",
+					"name": "Variante: pasado desconocido",
+					"entries": [
+						"El DM escoge tus dos competencias entre todas las habilidades y elige tus herramientas, pero no te dice por qué las tienes. No conoces absolutamente nada de tu pasado, por lo que el DM tiene potestad absoluta sobre él."
+					]
 				}
 			]
 		},
@@ -20160,7 +20463,26 @@
 			],
 			"toolProficiencies": [
 				{
-					"leatherworker's tools": true
+					"leatherworker's tools": true,
+					"herramientas de cazador|Himo": true
+				}
+			],
+			"startingEquipment": [
+				{
+					"_": [
+						"herramientas de cazador|Himo",
+						{
+							"special": "un trofeo de caza"
+						},
+						{
+							"special": "una licencia de cazador"
+						},
+						"traveler's clothes|phb",
+						{
+							"item": "pouch|phb",
+							"containsValue": 1000
+						}
+					]
 				}
 			],
 			"entries": [
@@ -20170,26 +20492,26 @@
 					"items": [
 						{
 							"type": "item",
-							"name": "Skill Proficiencies",
+							"name": "Skill Proficiencies:",
 							"entry": "{@skill Stealth}, {@skill Survival}"
 						},
 						{
 							"type": "item",
-							"name": "Tool Proficiencies",
-							"entry": "Herramientas de peletero y de cazador"
+							"name": "Tool Proficiencies:",
+							"entry": "{@item leatherworker's tools|phb|herramientas de peletero} y {@item Herramientas de Cazador|Himo|herramientas de cazador}"
 						},
 						{
 							"type": "item",
-							"name": "Equipment",
-							"entry": "Herramientas de cazador, trofeo de caza, licencia de cazador, {@item traveler's clothes|phb} y una {@item pouch|phb} con 10 po"
+							"name": "Equipment:",
+							"entry": "{@item Herramientas de Cazador|Himo|herramientas de cazador}, un trofeo de caza, una licencia de cazador, una {@item traveler's clothes|phb|muda de viaje} y una {@item pouch|phb|bolsa} con 10 po."
 						}
 					]
 				},
 				{
-					"name": "Feature: Vida de Cazador",
+					"name": "Feature: Trampero conocido",
 					"type": "entries",
 					"entries": [
-						"Tienes ventaja al colocar trampas con cepos, cuerdas o redes. En una zona silvestre habitada puedes subsistir moderadamente mientras trabajas como cazador y alimentar hasta a 10 criaturas."
+						"Tienes cierta reputación como cazador en tu zona y sabrías hacerte valer si viajaras a otra. Si tienes acceso a una zona silvestre habitada, puedes subsistir de forma moderada mientras trabajas como cazador y alimentarte a ti y hasta a 10 criaturas."
 					],
 					"data": {
 						"isFeature": true
