@@ -503,7 +503,7 @@
       "name": "Spellcasting",
       "source": "Himo",
       "entries": [
-        "Tiene el mismo tipo de spellcasting que el hechicero en cuanto a slots y conjuros conocidos, no puede castear rituales por sí mismo y tiene la misma cantidad de cantrips que el clérigo. Usa el Supernal como componente verbal y el Libro de Nombres como foco arcano."
+        "Tiene una cantidad de conjuros y cantrips preparados según la tabla. Puede cambiar 1 conjuro cada vez que sube de nivel y no puede castear rituales por sí mismo. Usa el Supernal como componente verbal y el Libro de Nombres como foco arcano."
       ],
       "className": "Lexarca",
       "classSource": "Himo",

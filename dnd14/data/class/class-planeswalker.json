@@ -512,7 +512,7 @@
       "name": "Transporte de Plano",
       "source": "Himo",
       "entries": [
-        "Una vez al día, como acción, puedes teletransportarte a ti y a 5 criaturas a 5 pies de ti a uno de los planos de tu Consciencia Planar. El DM elige el lugar exacto en el que aparecéis. En una hora, tú y todas las criaturas transportadas volvéis al punto en el que partisteis en el plano de origen."
+        "Una vez al día, como acción, puedes teletransportarte a ti y a 5 criaturas voluntarias a 5 pies de ti a uno de los planos de tu Consciencia Planar. El DM elige el lugar exacto en el que aparecéis. En una hora, tú y todas las criaturas transportadas volvéis al punto en el que partisteis en el plano de origen."
       ],
       "className": "Planeswalker",
       "classSource": "Himo",
@@ -1897,7 +1897,7 @@
                 ["5", "{@spell Desconcierto|GMAM}, {@spell Shadow Blade|XGE}"],
                 ["9", "{@spell Bestow Curse|PHB}, {@spell Spirit Shroud|TCE}"],
                 ["13", "{@spell Evard's Black Tentacles|PHB}, {@spell Summon Greater Demon|XGE}"],
-                ["17", "{@spell Precio del Alma|GdR|Precio del ALma}, {@spell Contagion|PHB}"]
+                ["17", "{@spell Precio del Alma|GdR|Precio del Alma}, {@spell Contagion|PHB}"]
               ]
             }
           ]

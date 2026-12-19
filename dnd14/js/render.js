@@ -7089,6 +7089,11 @@ Renderer.feat = class {
 
 		Renderer.utils.initFullEntries_(feat);
 
+		if (feat.source === Parser.SRC_HIMO) {
+			feat._fullEntries.unshift(...abilsToDisplay.map(ability => `{@b {@i Ability Score Increase.}} ${Renderer.feat._mergeAbilityIncrease_getText(ability)}`));
+			return;
+		}
+
 		const targetList = feat._fullEntries.find(ent => ent.type === "list");
 
 		// FTD+ style
