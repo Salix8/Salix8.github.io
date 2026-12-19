@@ -1,0 +1,869 @@
+{
+	"class": [
+		{
+			"name": "Juggernaut",
+			"source": "HMBA",
+			"page": "??",
+			"hd": {
+				"number": 1,
+				"faces": 12
+			},
+			"proficiency": [
+				"str",
+				"con"
+			],
+			"startingProficiencies": {
+				"armor": [
+					"light",
+					"medium",
+					"heavy",
+					"shield"
+				],
+				"weapons": [
+					"Simples",
+					"Marciales"
+				],
+				"tools": [
+					"-"
+				],
+				"skills": [
+					{
+						"choose": {
+							"count": 2,
+							"from": [
+								"athletics",
+								"insight",
+								"investigation",
+								"medicine",
+								"perception",
+								"survival"
+							]
+						}
+					}
+				]
+			},
+			"startingEquipment": {
+				"additionalFromBackground": true,
+				"default": [
+					"(a) Una Chain Mail o (b) una Scale Mail.",
+					"(a) un arma marcial y un escudo o (b) dos armas marciales.",
+					"(a) Pack de dungeoneer o (b) un explorer’s pack."
+				],
+				"goldAlternative": "5d4x10 GP"
+			},
+			"multiclassing": {
+				"requirements": {
+					"str": 13,
+					"con": 13
+				},
+				"proficienciesGained": {
+					"armor": [
+						"light",
+						"medium",
+						"shield"
+					],
+					"weapons": [
+						"simples",
+						"marciales"
+					]
+				}
+			},
+			"fluff": {
+				"entries": [
+					"Tu CD se calcula de la siguiente forma: 8+BC+Mo. Constitución"
+				]
+			},
+			"classTableGroups": [
+				{
+					"colLabels": [
+						"Battlecries"
+					],
+					"rows": [
+						[2],
+						[2],
+						[3],
+						[3],
+						[3],
+						[4],
+						[4],
+						[4],
+						[4],
+						[5],
+						[5],
+						[5],
+						[5],
+						[6],
+						[6],
+						[6],
+						[7],
+						[7],
+						[7],
+						[8]
+					]
+				}
+			],
+			"classFeatures": [
+				"Iron Bond|Juggernaut|HMBA|1|HMBA",
+				"Battlecry|Juggernaut|HMBA|1|HMBA",
+				"Especialidad de Juggernaut|Juggernaut|HMBA|2|HMBA",
+				"Salud Superior|Juggernaut|HMBA|2|HMBA",
+				"Ideal de Juggernaut|Juggernaut|HMBA|3|HMBA",
+				"Ability Score Improvement|Juggernaut|HMBA|4|HMBA",
+				"Físico Poderoso|Juggernaut|HMBA|5|HMBA",
+				"Multiataque|Juggernaut|HMBA|5|HMBA",
+				"Iron Bond Mejorado|Juggernaut|HMBA|6|HMBA",
+				"Estacada|Juggernaut|HMBA|6|HMBA",
+				"Ideal Feature|Juggernaut|HMBA|7|HMBA",
+				"Ability Score Improvement|Juggernaut|HMBA|8|HMBA",
+				"Infatigable|Juggernaut|HMBA|9|HMBA",
+				"Grapple Mejorado|Juggernaut|HMBA|10|HMBA",
+				"Ideal Feature|Juggernaut|HMBA|11|HMBA",
+				"Ability Score Improvement|Juggernaut|HMBA|12|HMBA",
+				"Empuje Mejorado|Juggernaut|HMBA|13|HMBA",
+				"Mejora de Salud Superior|Juggernaut|HMBA|13|HMBA",
+				"Jötungrip|Juggernaut|HMBA|14|HMBA",
+				"Ideal Feature|Juggernaut|HMBA|15|HMBA",
+				"Ability Score Improvement|Juggernaut|HMBA|16|HMBA",
+				"Mejora de Especialidad de Juggernaut|Juggernaut|HMBA|17|HMBA",
+				"Nervios de Acero|Juggernaut|HMBA|18|HMBA",
+				"Ability Score Improvement|Juggernaut|HMBA|19|HMBA",
+				"Fuerza imparable|Juggernaut|HMBA|20|HMBA"
+			],
+			"subclassTitle": "Ideales de Juggernaut"
+		}
+	],
+	"classFeature": [
+		{
+			"name": "Iron Bond",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 1,
+			"entries": [
+				"A nivel 1, obtienes la capacidad de formar un vínculo poderoso con tu arma. Puedes vincularte con un arma a lo largo de 1 hora, proceso que puede realizarse durante un descanso corto. Debes sostener el arma durante todo ese tiempo; al finalizar, obtienes los siguientes beneficios mientras empuñas el arma vinculada:",
+				{
+					"type": "list",
+					"items": [
+						"Tu arma vinculada es indestructible mediante medios no mágicos, no tiene peso para ti y pesa tres veces su peso normal para otras criaturas.",
+						"Conoces la dirección general en la que se encuentra tu arma vinculada, siempre que esté en el mismo plano de existencia, y puedes determinar su ubicación exacta si te encuentras a una distancia de 30 pies o menos de ella."
+					]
+				},
+				"Aviso: También puedes establecer un Iron Bond con un escudo; al hacerlo, este obtiene las siguientes propiedades adicionales:",
+				{
+					"type": "list",
+					"items": [
+						"El escudo vinculado se considera un arma cuerpo a cuerpo sencilla que inflige 1d6 puntos de daño contundente.",
+						"Puedes equiparte o desequipar el escudo mediante la acción de Interactuar con un objeto."
+					]
+				}
+			]
+		},
+		{
+			"name": "Battlecry",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 1,
+			"entries": [
+				"Al nivel 1, con la bonus, puedes provocar a tus enemigos para que te ataquen, o bien para infundir ánimo a tus aliados.",
+				"Puedes usar tus battlecries un número de veces igual a lo indicado en la tabla por descanso corto.",
+				{
+					"type": "entries",
+					"name": "Taunt",
+					"entries": [
+						"Elige a una criatura que se encuentre a un máximo de 30ft de ti y que pueda verte u oírte. La criatura afectada debe superar una tirada de salvación de Sabiduría o tendrá desventaja en cualquier ataque que haga contra alguien que no seas tú hasta el final de su siguiente turno. Las criaturas son inmunes a este efecto si no pueden verte ni oírte, o si son inmunes a miedo."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Rally",
+					"entries": [
+						"Cualquier criatura de tu elección a 30ft de ti ganan una cantidad de HPT igual a tu nivel de juggernaut."
+					]
+				}
+			]
+		},
+		{
+			"name": "Especialidad de Juggernaut",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 2,
+			"entries": [
+				"A nivel 2, consigues una Especialidad de combate. Elige una de las siguientes opciones:",
+				{
+					"type": "entries",
+					"name": "Manos Pesadas",
+					"entries": [
+						"Tus ataques son brutales e inesperadamente contundentes. Cuando logras un golpe crítico con un ataque cuerpo a cuerpo, la criatura tiene desventaja en su siguiente tirada de ataque."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Defensa Temeraria",
+					"entries": [
+						"Si ves venir un golpe potente, sabes cómo desviarlo con todas tus fuerzas. Sin embargo, el esfuerzo te deja expuesto a un contraataque. Cuando una criatura te impacta con un ataque, puedes gastar tu reacción y obligarla a repetir la tirada de ataque, debiendo utilizar el nuevo resultado. Al hacerlo, el próximo ataque contra ti antes del inicio de tu próximo turno tiene ventaja."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Fuerza Inquebrantable",
+					"entries": [
+						"Eres tan fuerte que, literalmente, solo puedes confiar en alguien tanto como la distancia a la que eres capaz de lanzarlo. Tus empujones que hagas durante tu turno mueven al objetivo 5ft extra. Además, si una criatura de un tamaño igual o inferior al tuyo te hace un ataque a melé, puedes usar tu reacción para empujarlo."
+					]
+				}
+			]
+		},
+		{
+			"name": "Salud Superior",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 2,
+			"entries": [
+				"A nivel 2, tu máximo de puntos de golpe aumenta en 2, y aumenta en 1 cada vez que ganas un nivel de Juggernaut. A nivel 13, tu máximo de puntos de golpe aumenta en 13 puntos adicionales y, a partir de entonces, aumenta en 2 cada vez que ganas un nivel de Juggernaut."
+			]
+		},
+		{
+			"name": "Ideal de Juggernaut",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 3,
+			"entries": [
+				"A nivel 3, eliges un Ideal de Juggernaut de la lista de opciones disponibles. Tu elección te otorga rasgos a nivel 3 y de nuevo a los niveles 7, 11 y 15."
+			]
+		},
+		{
+			"name": "Ability Score Improvement",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 4,
+			"entries": [
+				"When you reach 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+				"If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+			]
+		},
+		{
+			"name": "Físico Poderoso",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 5,
+			"entries": [
+				"A nivel 5, aprendes a emplear tu formidable fuerza tanto para el ataque como para el control. Tienes expertise en Atletismo, y si ya eras competente antes de ganar este rasgo, eliges otra competencia de la lista de juggernaut."
+			]
+		},
+		{
+			"name": "Multiataque",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 5,
+			"entries": [
+				"Ejerces la violencia 2 veces."
+			]
+		},
+		{
+			"name": "Iron Bond Mejorado",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 6,
+			"entries": [
+				"A partir del nivel 6, obtienes los siguientes beneficios:",
+				{
+					"type": "list",
+					"items": [
+						"Si tu arma vinculada se encuentra a una distancia de hasta 30ft de ti, puedes usar tu bonus para invocarla a tu mano.",
+						"Como bonus, puedes enviar tu arma vinculada a una dimensión de bolsillo y volver a invocarla mediante otra acción adicional. Solo puedes enviar tu arma vinculada a la dimensión de bolsillo si la tienes equipada. El arma puede permanecer en dicha dimensión indefinidamente sin sufrir ningún efecto negativo."
+					]
+				},
+				"Además, tu arma vinculada se considera mágica a la hora de contabilizar resistencias e inmunidades."
+			]
+		},
+		{
+			"name": "Estacada",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 6,
+			"entries": [
+				"A nivel 6, en combate, el área a 5 pies de ti se considera terreno difícil para criaturas de tu elección. Además, siempre que hagas un ataque de oportunidad, puedes intentar grapplear o empujar a la criatura."
+			]
+		},
+		{
+			"name": "Ideal Feature",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 7,
+			"entries": [
+				"Obtienes un nuevo rasgo de tu Ideal de Juggernaut."
+			]
+		},
+		{
+			"name": "Ability Score Improvement",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 8,
+			"entries": [
+				"When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+				"If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+			]
+		},
+		{
+			"name": "Infatigable",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 9,
+			"entries": [
+				"A partir del nivel 9, ganas un bonificador igual a tu BC en todas las tiradas de salvación para evitar el agotamiento; además, el nivel 5 de agotamiento ahora reduce tu velocidad a 5, y pasas a tener 7 niveles de agotamiento en lugar de 6. El nivel 6 equivale ahora a la inconsciencia, y el 7, a la muerte."
+			]
+		},
+		{
+			"name": "Grapple Mejorado",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 10,
+			"entries": [
+				"A nivel 10, al grapplear a una criatura, puedes arrastrarla contigo sin penalización a tu movimiento."
+			]
+		},
+		{
+			"name": "Ideal Feature",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 11,
+			"entries": [
+				"Obtienes un nuevo rasgo de tu Ideal de Juggernaut."
+			]
+		},
+		{
+			"name": "Ability Score Improvement",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 12,
+			"entries": [
+				"When you reach 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+				"If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+			]
+		},
+		{
+			"name": "Empuje Mejorado",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 13,
+			"entries": [
+				"A partir del nivel 13, siempre que empujes con éxito a una criatura, además cae prone."
+			]
+		},
+		{
+			"name": "Mejora de Salud Superior",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 13,
+			"entries": [
+				"A nivel 13, tu máximo de puntos de golpe aumenta en 13 puntos adicionales y, a partir de entonces, aumenta en 2 cada vez que ganas un nivel de Juggernaut."
+			]
+		},
+		{
+			"name": "Jötungrip",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 14,
+			"entries": [
+				"A nivel 14, puedes equipar armas a melé que vayan a dos manos con una sola mano, pero solo puedes añadir la mitad de tu BC a los ataques que hagas con ellas. Además, si te equipaste un arma versátil con una sola mano, puedes atacar como si lo hicieras a dos manos. Si eres de tamaño Pequeño, ahora puedes equiparte armas pesadas a dos manos sin penalizador alguno."
+			]
+		},
+		{
+			"name": "Ideal Feature",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 15,
+			"entries": [
+				"Obtienes un nuevo rasgo de tu Ideal de Juggernaut."
+			]
+		},
+		{
+			"name": "Ability Score Improvement",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 16,
+			"entries": [
+				"When you reach 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+				"If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+			]
+		},
+		{
+			"name": "Mejora de Especialidad de Juggernaut",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 17,
+			"entries": [
+				"Al nivel 17, la especialidad que elegiste al comienzo de tu aventura ha ganado más poder.",
+				{
+					"type": "entries",
+					"name": "Mano Pesada",
+					"entries": [
+						"Cuando golpees crítico, maxea dados."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Defensa Temeraria",
+					"entries": [
+						"Cuando utilices tu reacción para obligar a un atacante a volver a atacar, impones desventaja. Si, aun así, el ataque te golpea, puedes hacer un ataque con arma a melé contra dicha criatura como parte de la misma reacción."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Fuerza Inquebrantable",
+					"entries": [
+						"Cuando grapplees a una criatura, además está restrained."
+					]
+				}
+			]
+		},
+		{
+			"name": "Nervios de Acero",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 18,
+			"entries": [
+				"Al alcanzar el nivel 18, has sufrido tantas heridas que los golpes contundentes apenas te afectan. Cualquier golpe crítico contra ti pasa a considerarse un golpe normal."
+			]
+		},
+		{
+			"name": "Ability Score Improvement",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 19,
+			"entries": [
+				"When you reach 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+				"If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+			]
+		},
+		{
+			"name": "Fuerza imparable",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"level": 20,
+			"entries": [
+				"A nivel 20, como acción, puedes convertirte en el paradigma supremo de la fuerza, ganando los siguientes beneficios durante 1 minuto:",
+				{
+					"type": "list",
+					"items": [
+						"Tienes resistencia a todo tipo de daño.",
+						"Eres inmune a las condiciones de grapple, paralizado, petrificado, restrained, stunned y prone.",
+						"No puedes ser desplazado a la fuerza, tu velocidad no puede reducirse por ningún medio y puedes atravesar el espacio de cualquier criatura.",
+						"Los ataques que hagas con tu arma vinculada infligen el doble de daño a objetos y estructuras."
+					]
+				},
+				"Una vez que utilices este rasgo, no podrás volver a usarlo hasta que termines un descanso largo."
+			]
+		}
+	],
+	"subclass": [
+		{
+			"name": "Defender",
+			"shortName": "Defender",
+			"source": "HMBA",
+			"page": "??",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassFeatures": [
+				"Defender|Juggernaut|HMBA|Defender|HMBA|3|HMBA",
+				"Refugio|Juggernaut|HMBA|Defender|HMBA|7|HMBA",
+				"Bastión|Juggernaut|HMBA|Defender|HMBA|11|HMBA",
+				"Hospicio|Juggernaut|HMBA|Defender|HMBA|15|HMBA"
+			]
+		},
+		{
+			"name": "Ravager",
+			"shortName": "Ravager",
+			"source": "HMBA",
+			"page": "??",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassFeatures": [
+				"Ravager|Juggernaut|HMBA|Ravager|HMBA|3|HMBA",
+				"Determinado|Juggernaut|HMBA|Ravager|HMBA|7|HMBA",
+				"Oh no, no te vas|Juggernaut|HMBA|Ravager|HMBA|11|HMBA",
+				"Implacable|Juggernaut|HMBA|Ravager|HMBA|15|HMBA"
+			]
+		},
+		{
+			"name": "Giantslayer",
+			"shortName": "Giantslayer",
+			"source": "HMBA",
+			"page": "??",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassFeatures": [
+				"Giantslayer|Juggernaut|HMBA|Giantslayer|HMBA|3|HMBA",
+				"Estructura de Montaña|Juggernaut|HMBA|Giantslayer|HMBA|7|HMBA",
+				"Golpe titánico|Juggernaut|HMBA|Giantslayer|HMBA|11|HMBA",
+				"Titán|Juggernaut|HMBA|Giantslayer|HMBA|15|HMBA"
+			]
+		},
+		{
+			"name": "Dreadnought",
+			"shortName": "Dreadnought",
+			"source": "HMBA",
+			"page": "??",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassFeatures": [
+				"Dreadnought|Juggernaut|HMBA|Dreadnought|HMBA|3|HMBA",
+				"Reforzando las Filas|Juggernaut|HMBA|Dreadnought|HMBA|7|HMBA",
+				"Aguante|Juggernaut|HMBA|Dreadnought|HMBA|11|HMBA",
+				"Resolutivo|Juggernaut|HMBA|Dreadnought|HMBA|15|HMBA"
+			]
+		},
+		{
+			"name": "Sanguinario",
+			"shortName": "Sanguinario",
+			"source": "HMBA",
+			"page": "??",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassFeatures": [
+				"Sanguinario|Juggernaut|HMBA|Sanguinario|HMBA|3|HMBA",
+				"Bloodsense|Juggernaut|HMBA|Sanguinario|HMBA|7|HMBA",
+				"Encanto Sobrenatural|Juggernaut|HMBA|Sanguinario|HMBA|11|HMBA",
+				"Escape Brumoso|Juggernaut|HMBA|Sanguinario|HMBA|15|HMBA"
+			]
+		}
+	],
+	"subclassFeature": [
+		{
+			"name": "Defender",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Defender",
+			"subclassSource": "HMBA",
+			"level": 3,
+			"entries": [
+				"Los defensores son juggernauts que buscan proteger y sanar a quienes los rodean. Estén tanto en primera línea conteniendo al enemigo, como en la retaguardia manteniendo a salvo a un mago o a un arquero, resultan una incorporación valiosa para cualquier equipo, tanto por su capacidad para recibir daño como para infligirlo.",
+				{
+					"type": "entries",
+					"name": "Sacrificio de Vida",
+					"entries": [
+						"A partir del nivel 3, como acción, puedes sacrificar una pequeña parte de ti mismo para sanar a tus aliados o destruir a tus enemigos. Puedes gastar una cantidad de Dados de Golpe por ronda igual a la mitad de tu bonificador por competencia.",
+						"{@b {@i Sanar}}. Como acción, puedes tocar a una criatura y sanarla gastando algunos de tus Dados de Golpe. Tira los dados y suma tu modificador de Constitución a cada uno para determinar la cantidad total de curación.",
+						"{@b {@i Dañar}}. Cuando impactas a una criatura con un ataque de arma a melé, puedes gastar Dados de Golpe para imbuir tu ataque con una ráfaga de energía radiante. Añade cada dado gastado al daño del arma, sumando tu modificador de constitución a cada uno."
+					]
+				}
+			]
+		},
+		{
+			"name": "Refugio",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Defender",
+			"subclassSource": "HMBA",
+			"level": 7,
+			"entries": [
+				"A partir del nivel 7, puedes hacer checks de Medicina como bonus en tu turno, y ganas competencia en dicha habilidad. Si ya eras competente, puedes elegir una de las siguientes habilidades: Intimidación, Insight, Percepción o Supervivencia.",
+				"Además, tienes ventaja en los checks para diagnosticar enfermedades y otras afecciones médicas, o para identificar las heridas de una criatura o la causa de su muerte."
+			]
+		},
+		{
+			"name": "Bastión",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Defender",
+			"subclassSource": "HMBA",
+			"level": 11,
+			"entries": [
+				"A partir del nivel 11, mientras tengas equipado tu escudo y lo tengas vinculado, puedes usar tu acción para crear una cúpula de fuerza impenetrable con un radio de 15 pies a tu alrededor, la cual permanece activa hasta el final de tu siguiente turno.",
+				"Al crear la cúpula, elige cualquier número de criaturas voluntarias que puedas ver en un radio de 120 pies. Cada una de estas criaturas se teletransporta a un espacio desocupado de su elección dentro de la cúpula. Tú y las criaturas designadas podéis moveros a través de la cúpula libremente.",
+				"Si una criatura hostil se encuentra en el área de la cúpula en el momento de crearla, es empujada al espacio desocupado más cercano y debe hacer una salvación de Constitución. Con un fallo recibe {@damage 2d8} de daño por fuerza.",
+				"La cúpula impide que las criaturas hostiles la atraviesen o ataquen a través de ella tanto con armas a melé, distancia o conjuros. Puedes usar este rasgo solo una vez al día."
+			]
+		},
+		{
+			"name": "Hospicio",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Defender",
+			"subclassSource": "HMBA",
+			"level": 15,
+			"entries": [
+				"A partir del nivel 15, ganas el poder de traer de vuelta a alguien que haya muerto recientemente. Puedes castear {@spell revivify} una vez al día sin gastar componentes."
+			]
+		},
+		{
+			"name": "Ravager",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Ravager",
+			"subclassSource": "HMBA",
+			"level": 3,
+			"entries": [
+				"La frase “la mejor defensa es un buen ataque” define a esta subclase. Los Ravagers son fuerzas imparables que encuentran la defensa a través de la violencia. Su objetivo es terminar los combates lo más rápido posible, infligiendo un daño constante, ya sea atacando o reposicionando a sus enemigos.",
+				{
+					"type": "entries",
+					"name": "Despiadado",
+					"entries": [
+						"A partir de nivel 3 tus empujes infligen daño contundente igual a tu modificador de Fuerza.",
+						"Además, cuando inicias con éxito un grapple y al comienzo de cada uno de tus turnos, cualquier criatura que tengas grappleada recibe daño contundente igual a tu modificador de Fuerza."
+					]
+				}
+			]
+		},
+		{
+			"name": "Determinado",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Ravager",
+			"subclassSource": "HMBA",
+			"level": 7,
+			"entries": [
+				"A nivel 7, poco puede interponerse entre ti y tus objetivos. Ignoras el terreno difícil no mágico y obtienes velocidades de escalada y natación iguales a tu velocidad a pie. Además, puedes moverte a través del espacio de una criatura hostil, aunque no puedes terminar tu movimiento en un espacio ocupado."
+			]
+		},
+		{
+			"name": "Oh no, no te vas",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Ravager",
+			"subclassSource": "HMBA",
+			"level": 11,
+			"entries": [
+				"A partir del nivel 11, cuando una criatura hostil escape de tu grapple, puedes usar tu reacción para grapplear a esa o cualquier otra criatura a 5 pies de ti."
+			]
+		},
+		{
+			"name": "Implacable",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Ravager",
+			"subclassSource": "HMBA",
+			"level": 15,
+			"entries": [
+				"Al alcanzar el nivel 15, incluso cuando tu fuerza comienza a flaquear, sigues luchando. Tener 0 HP no te deja inconsciente; no obstante, debes seguir haciendo tiradas de muerte y sufres los efectos habituales de recibir daño mientras te encuentras a 0 puntos de golpe."
+			]
+		},
+		{
+			"name": "Giantslayer",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Giantslayer",
+			"subclassSource": "HMBA",
+			"level": 3,
+			"entries": [
+				"Los giantslayers concentran toda su fuerza y destreza con las armas en golpes únicos y poderosos, destinados a incapacitar incluso a los adversarios más imponentes. Gracias a su envergadura y corpulencia, son capaces de agarrar, inmovilizar y someter a oponentes de un tamaño muy superior. Se enorgullecen de sus tácticas singulares para combatir a tales monstruos y de su resistencia frente a los ataques de estos, a quienes responden con una ferocidad equivalente.",
+				{
+					"type": "entries",
+					"name": "Agrandar",
+					"entries": [
+						"A partir del nivel 3, posees la capacidad de crecer hasta alcanzar un tamaño inmenso para luchar contra tus enemigos. Con la bonus, ganas los siguientes beneficios durante un minuto:",
+						{
+							"type": "list",
+							"items": [
+								"Tu tamaño se duplica en todas sus dimensiones y tu peso se multiplica por ocho.",
+								"Tu tamaño aumenta una categoría. Si eras de tamaño Pequeño, ahora pasas a ser Mediano. Si eras de tamaño Mediano, ahora pasas a ser Grande.",
+								"Obtienes ventaja en las pruebas de Fuerza y en las tiradas de salvación de Fuerza.",
+								"Tus armas también crecen para adaptarse a tu nuevo tamaño. Mientras estas armas permanecen agrandadas, infliges 1d4 de daño adicional al realizar ataques cuerpo a cuerpo con ellas.",
+								"Todo lo que llevas puesto o transportas cambia de tamaño contigo. Cualquier objeto que sueltes recupera su tamaño normal al instante.",
+								"Si no hay suficiente espacio para que tu tamaño se duplique, alcanzarás el mayor tamaño posible dentro del espacio disponible.",
+								"Este efecto no puede ser contrarrestado ni disipado."
+							]
+						},
+						"Puedes utilizar este rasgo dos veces al día. A partir del nivel 11, recuperas todos los usos gastados cada vez que finalices un descanso corto o largo."
+					]
+				}
+			]
+		},
+		{
+			"name": "Estructura de Montaña",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Giantslayer",
+			"subclassSource": "HMBA",
+			"level": 7,
+			"entries": [
+				"A partir del nivel 7, te has agrandado tanto que parte de ese crecimiento ha permanecido incluso después de volver a tu tamaño normal. Cuando obtengas esta característica, tira 3d4. Tu estatura aumenta una cantidad de pulgadas (2,5 cm por pulgada) igual al resultado de la tirada.",
+				"Además, se te considera de una categoría de tamaño superior a la hora de determinar tu capacidad de carga y el peso que puedes empujar, arrastrar o levantar."
+			]
+		},
+		{
+			"name": "Golpe titánico",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Giantslayer",
+			"subclassSource": "HMBA",
+			"level": 11,
+			"entries": [
+				"A partir del nivel 11, aplastas alegremente a tus oponentes hasta reducirlos a polvo. Cuando realizas un ataque con un arma cuerpo a cuerpo, puedes darte desventaja. Si impactas, el ataque se considera un golpe crítico. No puedes utilizar este rasgo si ya tienes desventaja en la tirada de ataque."
+			]
+		},
+		{
+			"name": "Titán",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Giantslayer",
+			"subclassSource": "HMBA",
+			"level": 15,
+			"entries": [
+				"Al alcanzar el nivel 15, como bonus, puedes gastar dos usos de Agrandar, en lugar de uno, para aumentar aún más tu tamaño. También puedes usar la bonus cuando estás bajo los efectos de agrandar para gastar otro uso y estar bajo los efectos de titán. Los nuevos beneficios de esta forma son:",
+				{
+					"type": "list",
+					"items": [
+						"Tu tamaño normal se cuadruplica en todas sus dimensiones, y tu peso se multiplica por sesenta y cuatro.",
+						"Tu tamaño aumenta en dos categorías respecto al original. Si eras Pequeño, ahora pasas a ser Grande. Si eras Mediano, ahora pasas a ser Enorme.",
+						"Tus armas también crecen para adaptarse a tu nuevo tamaño. Mientras estas armas tienen un tamaño de «titán», infliges 2d4 de daño adicional al realizar ataques con ellas en combate cuerpo a cuerpo."
+					]
+				}
+			]
+		},
+		{
+			"name": "Dreadnought",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Dreadnought",
+			"subclassSource": "HMBA",
+			"level": 3,
+			"entries": [
+				"Algunos colosos viven toda su existencia recibiendo golpes y castigos, pero esto les ha forjado una ideología de supervivencia: sobrevivir al enemigo en combate es el camino garantizado hacia la victoria. Los dreadnoughts hacen precisamente eso: ignoran una y otra vez los golpes más devastadores, hasta que su oponente termina agotándose y recibe el golpe de gracia.",
+				"Auténticos profesionales entre los juggernauts, los acorazados parecen no flaquear jamás. Incluso en las batallas más grandes y sangrientas, ellos y su escuadrón son siempre los últimos en quedar en pie.",
+				{
+					"type": "entries",
+					"name": "Formación defensiva",
+					"entries": [
+						"A nivel 3, todos los aliados que se encuentren a 5 pies o menos de ti ganan cobertura media. Además, cuando una criatura que puedas ver ataque a un objetivo distinto a ti que se encuentre a 5 pies o menos de ti, puedes usar tu reacción para imponer desventaja en la tirada de ataque. Si el ataque impacta, puedes infligir al atacante una cantidad de daño contundente igual a tu modificador de Fuerza."
+					]
+				}
+			]
+		},
+		{
+			"name": "Reforzando las Filas",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Dreadnought",
+			"subclassSource": "HMBA",
+			"level": 7,
+			"entries": [
+				"En el nivel 7, cuando hagas la acción de Ayuda para ayudar con un check de Carisma, la criatura a la que ayudaste gana una bonificación a la tira igual al número de aliados que puedas ver a 10 pies de ti, hasta una bonificación máxima de +5.",
+				"Además, obtienes competencia en una de las skills a carisma que no tuvieras ya."
+			]
+		},
+		{
+			"name": "Aguante",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Dreadnought",
+			"subclassSource": "HMBA",
+			"level": 11,
+			"entries": [
+				"Al nivel 11, todo el daño que recibas, a excepción del daño psíquico, se reduce en una cantidad igual a tu modificador de Constitución."
+			]
+		},
+		{
+			"name": "Resolutivo",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Dreadnought",
+			"subclassSource": "HMBA",
+			"level": 15,
+			"entries": [
+				"A nivel 15, al inicio de cada uno de tus turnos, si te quedan menos HP que un tercio de tu lv de juggernaut pero aún no estás a 0 HP, recuperas una cantidad de HP igual a tu modificador de Constitución más la mitad de tu nivel de Juggernaut."
+			]
+		},
+		{
+			"name": "Sanguinario",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Sanguinario",
+			"subclassSource": "HMBA",
+			"level": 3,
+			"entries": [
+				"Los sanguinarios suelen ser aventureros desafortunados que, tras ser mordidos por un vampiro, obtuvieron el poder de drenar la vida. Estos seres, auténticas fuerzas imparables, suelen estar sometidos a señores vampiros más poderosos; sin embargo, algunos han logrado acceder a facultades similares gracias a la investigación, la planificación o, sencillamente, a la suerte, ya sea buena o mala.",
+				"Independientemente de cómo hayan obtenido este poder, son individuos feroces e intimidantes que, a pesar de las graves heridas que sufren, parecen recomponerse ante tus propios ojos.",
+				{
+					"type": "entries",
+					"name": "Golpes Absorbentes",
+					"entries": [
+						"A partir del nivel 3, tus ataques adquieren un aura que drena vida.",
+						"Una vez por turno, cuando impactas a una criatura viva con un ataque de arma cuerpo a cuerpo, ganas HPT equivalentes a tu modificador de Constitución, y el máximo de puntos de golpe de la criatura se reduce en la misma cantidad. Esta reducción dura hasta que el objetivo termine un descanso largo. El objetivo muere si este efecto reduce su máximo de HP a 0.",
+						"Además, al alcanzar el nivel 15, puedes utilizar Golpes absorbentes dos veces por turno, y los HPT obtenidos mediante esta característica son acumulables."
+					]
+				}
+			]
+		},
+		{
+			"name": "Bloodsense",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Sanguinario",
+			"subclassSource": "HMBA",
+			"level": 7,
+			"entries": [
+				"A nivel 7, tienes ventaja en cualquier check para detectar un disfraz ilusorio a menos de 10 pies de ti, así como en todas las pruebas para localizar a humanoides vivos que impliquen el uso del olfato o la detección de sangre.",
+				"Además, si hay un humanoide vivo a menos de 10 pies de ti, conoces su ubicación."
+			]
+		},
+		{
+			"name": "Encanto Sobrenatural",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Sanguinario",
+			"subclassSource": "HMBA",
+			"level": 11,
+			"entries": [
+				"A partir del nivel 11, como acción, eliges una criatura humanoide que puedas ver a 30 pies. Si el objetivo puede verte, salva Sabiduría o queda charmed por ti. El objetivo te considera un amigo de confianza a quien debe hacer caso y proteger. Aunque el objetivo no está bajo tu control, interpreta tus peticiones o acciones de la manera más favorable posible.",
+				"Si tú o tus compañeros causáis daño al objetivo encantado, el efecto termina. De lo contrario, el efecto dura 1 minuto o hasta que quedes inconsciente, te encuentres en un plano de existencia distinto al del objetivo, o gastes la bonus para acabar el efecto.",
+				"No puedes tener este efecto activo en dos criaturas a la vez. Volver a usar este rasgo acaba el efecto anterior. Si una criatura salva contra este rasgo, es inmune durante 24 horas."
+			]
+		},
+		{
+			"name": "Escape Brumoso",
+			"source": "HMBA",
+			"className": "Juggernaut",
+			"classSource": "HMBA",
+			"subclassShortName": "Sanguinario",
+			"subclassSource": "HMBA",
+			"level": 15,
+			"entries": [
+				"Al alcanzar el nivel 15, si tus HP se reducen a 0, en su lugar se reducen a 1 y pasas a estar inmediatamente bajo los efectos del conjuro {@spell gaseous form} durante 1 minuto.",
+				"Una vez que utilices este rasgo, no podrás volver a usarlo hasta que termines un descanso largo."
+			]
+		}
+	]
+}

@@ -11,6 +11,7 @@
 	"fighter": "class-fighter.json",
 	"guardian": "class-guardian.json",
 	"himo-base-subclasses": "class-himo-base-subclasses.json",
+	"juggernaut": "class-juggernaut.json",
 	"lexarch": "class-lexarch.json",
 	"martial-expert": "class-martial-expert.json",
 	"monk": "class-monk.json",

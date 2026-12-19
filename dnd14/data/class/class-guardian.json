@@ -75,7 +75,7 @@
         "Tienes un fuego dentro que te permite aguantar golpes que llevarían a cualquiera a rendirse. Los daños contundentes, cortantes y perforantes que recibas son reducidos en una cantidad igual a una tirada de tu inner fire mientras reúnas las siguientes condiciones:",
         {"type": "list", "items": ["Llevas armadura media o pesada.", "No estás {@condition incapacitated}.", "Tu velocidad no es 0."]},
         "Tu inner fire escala según la tabla. Si no llevas armadura mediana o pesada pero cumples el resto de requisitos, puedes usar tu reacción para seguir reduciendo los daños mencionados.",
-        "Aviso: La reducción de daño se da antes de aplicar otras reducciones y/o resistencias."
+        {"type": "inset", "name": "Aviso", "entries": ["La reducción de daño se da antes de aplicar otras reducciones y/o resistencias."]}
       ]
     },
     {
