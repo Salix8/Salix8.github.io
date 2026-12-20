@@ -12677,6 +12677,11 @@ Renderer.item = class {
 				}
 			});
 
+		// A shield that is also a weapon can receive two different +N variants.
+		if (baseItem.weapon && baseItem.type === "S" && /^\+[123] Shield(?: \(\*\))?$/.test(genericVariant.name)) {
+			specificVariant.name += " (escudo)";
+		}
+
 		Renderer.item._createSpecificVariants_mergeVulnerableResistImmune({specificVariant, inherits});
 
 		// Inherit fluff

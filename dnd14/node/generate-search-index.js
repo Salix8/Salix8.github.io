@@ -30,6 +30,23 @@ async function pMain () {
 
 	console.log("##### Creating primary index... #####");
 	const index = await utS.UtilSearchIndex.pGetIndex();
+	const baseData = JSON.parse(fs.readFileSync("data/items-base.json", "utf8"));
+	const himoWeapons = baseData.baseitem.filter(it => it.source === "Himo" && it.weapon);
+	const variants = await Renderer.item.getAllIndexableItems(
+		JSON.parse(fs.readFileSync("data/magicvariants.json", "utf8")),
+		{...baseData, baseitem: himoWeapons},
+	);
+	const indexed = new Set(index.x.map(it => `${it.c}|${it.u}`));
+	let nextId = Math.max(...index.x.map(it => it.id)) + 1;
+	let nextSourceId = Math.max(...Object.values(index.m.s)) + 1;
+	for (const variant of variants) {
+		const url = UrlUtil.encodeForHash([variant.name, variant.source]);
+		const key = `${Parser.CAT_ID_ITEM}|${url}`;
+		if (indexed.has(key)) continue;
+		if (index.m.s[variant.source] == null) index.m.s[variant.source] = nextSourceId++;
+		index.x.push({id: nextId++, c: Parser.CAT_ID_ITEM, u: url, s: index.m.s[variant.source], h: 1, n: variant.name.toAscii(), ...(variant.page != null ? {p: variant.page} : {})});
+		indexed.add(key);
+	}
 	fs.writeFileSync("search/index.json", getJsonString(index), "utf8");
 	console.log("##### Creating secondary indexes... #####");
 	const indexAdditionalItems = await utS.UtilSearchIndex.pGetIndexAdditional(Parser.CAT_ID_ITEM);

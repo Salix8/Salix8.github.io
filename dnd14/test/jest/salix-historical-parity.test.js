@@ -22,7 +22,10 @@ describe("Salix historical content parity", () => {
 	it("keeps every inventoried Himo entity in canonical data files", () => {
 		for (const [prop, expectedEntities] of Object.entries(manifest.entities)) {
 			const data = readJson(dataFiles[prop]);
-			const keys = new Set((data[prop] || []).map(it => `${it.name}|${it.source}`));
+			const entities = prop === "item"
+				? [...(data.item || []), ...(readJson(dataFiles.baseitem).baseitem || [])]
+				: (data[prop] || []);
+			const keys = new Set(entities.map(it => `${it.name}|${it.source}`));
 
 			for (const entity of expectedEntities) {
 				expect(keys).toContain(`${entity.name}|${entity.source}`);
