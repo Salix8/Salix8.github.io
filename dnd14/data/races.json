@@ -445,14 +445,6 @@
 			"entries": [
 				{
 					"type": "entries",
-					"name": "Suponen un 5% de la población",
-					"entries": [
-						"Pueden utilizar magia, y muchos lo saben pero lo mantienen en secreto, casi hasta el punto de olvidarlo. Siempre nacen con el pelo rojo o rosado en tonos vivos."
-					]
-				},
-				"Esta es la única clase de elfo que puede morir a causa de la edad, durando menos de 400 años. En muchos casos, los problemas ocasionados por su órgano mágico pueden hacerlos morir a los 100 o a los 200 años. En casos tan extremos en los que el poder es mayor, el pelo se vuelve rosado.",
-				{
-					"type": "entries",
 					"name": "Incremento de Puntuación de Característica",
 					"entries": [
 						"Tu puntuación de Carisma aumenta en 2 y tu puntuación de Inteligencia en 1."
@@ -486,7 +478,8 @@
 						"Usas tu propio cuerpo como Foco Arcano, por lo que no eres competente con ningún otro ni podrás serlo nunca. No podrás recibir focos arcanos superiores, pero contará como si siempre llevaras equipado el foco, aunque en realidad no lleves nada en las manos o tengas ambas manos ocupadas."
 					]
 				}
-			]
+			],
+			"hasFluff": true
 		},
 		{
 			"name": "Oni",
@@ -503,8 +496,6 @@
 			},
 			"darkvision": 60,
 			"entries": [
-				"Estas criaturas de aspecto demoníaco y ascendencia gigante habitan sobre todo el continente de Kara-Tur y este de Faerûn, concretamente la zona de Rashenmen, Thay y Mulhorand. En Faerûn se juntan en hordas que rara vez superan los 30 individuos, mientras que en su continente de origen se juntan en shogunatos de más de 300 oni. Se han llegado a encontrar imperios enteros escondidos en las sombras de las montañas y los bosques.",
-				"El sistema jerárquico y militar de un shogun u horda oni se basa en una meritocracia hereditaria. En otras palabras, mandarán aquellos linajes que cuenten con los mayores méritos. Si el linaje y/o su posición social están en peligro o en entredicho, el oni estará dispuesto a casi cualquier cosa por limpiar su nombre.",
 				{
 					"type": "entries",
 					"name": "Incremento de Puntuación",
@@ -569,7 +560,8 @@
 					]
 				},
 				"Tienes acceso a la dote racial Spellcasting Demoníaco."
-			]
+			],
+			"hasFluff": true
 		},
 		{
 			"name": "Spirit folk",
@@ -679,7 +671,6 @@
 			],
 			"darkvision": 120,
 			"entries": [
-				"Estas criaturas pueden vivir en el Underdark formando colonias gregarias o vagar en solitario por las profundidades de la tierra. Han logrado evolucionar hasta obtener entendimiento, y su fisionomía se ha adaptado hasta equiparar el antropomorfismo de los humanoides. Tienen fama de ser cazadores crueles y despiadados y de no entender las construcciones sociales ajenas a las suyas.",
 				{
 					"type": "entries",
 					"name": "Alineamiento",
@@ -778,7 +769,8 @@
 						}
 					]
 				}
-			]
+			],
+			"hasFluff": true
 		},
 		{
 			"name": "Aarakocra",
@@ -12557,7 +12549,8 @@
 						"No necesitas carrerilla para saltar al máximo potencial, y puedes calcularlos con la fuerza o la destreza indistintamente. Además, eres competente en Acrobacias."
 					]
 				}
-			]
+			],
+			"hasFluff": true
 		},
 		{
 			"name": "Avispa",
@@ -12584,7 +12577,8 @@
 						"Tienes la capacidad de comunicarte telepáticamente con cualquier criatura con un mínimo de 5 en inteligencia (-3) que pueda entenderte y que esté dispuesto a contraer dicho vínculo contigo. Para ello, debe estar a 30 pies de ti. Mientras estés vinculado con una criatura por medio de este rasgo, puedes sentir el dolor recibido por la otra criatura sin ser dañado realmente, localizar a dicha criatura y vincularte telepática y automáticamente con las criaturas que estén vinculadas con él telepáticamente, incluso si están fuera de tu rango."
 					]
 				}
-			]
+			],
+			"hasFluff": true
 		},
 		{
 			"name": "Escarabajo",
@@ -12611,7 +12605,8 @@
 						"Cuenta como una talla más grande al determinar su capacidad de carga y el peso que puede empujar, arrastrar o levantar."
 					]
 				}
-			]
+			],
+			"hasFluff": true
 		},
 		{
 			"name": "Hormiga",
@@ -12648,7 +12643,8 @@
 			],
 			"size": [
 				"S"
-			]
+			],
+			"hasFluff": true
 		},
 		{
 			"name": "Polilla",
@@ -12682,7 +12678,8 @@
 						"Cuando aparece una luz en medio de la oscuridad, la polilla debe hacer una salvación de Carisma 13 o verse atraído por la luz. La polilla cuenta como encantada por la luz y debe usar toda su movilidad posible para acercarse a esta tanto como pueda. Una vez llega, queda aturdida hasta que esta se apague o salve al final del turno. Cada vez que recibe daño puede volver a repetir la tirada. Al tener éxito, es inmune a dicha luz durante las próximas 24 horas."
 					]
 				}
-			]
+			],
+			"hasFluff": true
 		},
 		{
 			"name": "Amonkhet",
