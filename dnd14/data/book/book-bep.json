@@ -1,0 +1,65 @@
+{
+	"data": [
+		{
+			"type": "section",
+			"name": "Bestiario",
+			"entries": [
+				{
+					"type": "list",
+					"columns": 3,
+					"style": "list-catalogue",
+					"items": [
+						"{@creature Antfolk Alado|BEP}",
+						"{@creature Antfolk Chamán|BEP}",
+						"{@creature Antfolk Guerrero|BEP}",
+						"{@creature Antfolk Monarca|BEP}",
+						"{@creature Antfolk Obrero|BEP}",
+						"{@creature Beetlefolk Ciervo|BEP}",
+						"{@creature Beetlefolk Hércules|BEP}",
+						"{@creature Beetlefolk Pelotero|BEP}",
+						"{@creature Beetlefolk Tornasol|BEP}",
+						"{@creature Bugfolk Mariposa|BEP}",
+						"{@creature Bugfolk Mariposa Astral|BEP}",
+						"{@creature Bugfolk Mariposa de la Muerte|BEP}",
+						"{@creature Bugfolk Mariposa de la Muerte incompleta|BEP}",
+						"{@creature Bugfolk Mariposa Migratoria|BEP}",
+						"{@creature Bugfolk Mariposa Polinizadora|BEP}",
+						"{@creature Bugfolk Mosca|BEP}",
+						"{@creature Bugfolk Pulga|BEP}",
+						"{@creature Centifolk|BEP}",
+						"{@creature Mantisfolk Hembra|BEP}",
+						"{@creature Mantisfolk Macho|BEP}",
+						"{@creature Mothfolk Buscador de Ánimas|BEP}",
+						"{@creature Mothfolk Buscadora de Luz|BEP}",
+						"{@creature Mothfolk Buscadora de Sueños|BEP}",
+						"{@creature Mothfolk Commoner|BEP}",
+						"{@creature Mothfolk Espectro|BEP}",
+						"{@creature Mothfolk Guardián|BEP}",
+						"{@creature Mothfolk Monarca|BEP}",
+						"{@creature Mothfolk Profeta|BEP}",
+						"{@creature Snailfolk|BEP}",
+						"{@creature Snailfolk Explosivo|BEP}",
+						"{@creature Snailfolk Flagelante|BEP}",
+						"{@creature Spiderfolk Commoner|BEP}",
+						"{@creature Spiderfolk Emboscadora|BEP}",
+						"{@creature Spiderfolk Protectora del Nido|BEP}",
+						"{@creature Spiderfolk Susurradora|BEP}",
+						"{@creature Spiderfolk Tanar'ri|BEP}",
+						"{@creature Spiderfolk Tarántula|BEP}",
+						"{@creature Spiderfolk Tarántula Tanar'ri|BEP}",
+						"{@creature Termitefolk Alado|BEP}",
+						"{@creature Termitefolk Guerrero|BEP}",
+						"{@creature Termitefolk Obrero|BEP}",
+						"{@creature Termitefolk Reina|BEP}",
+						"{@creature Wasper|BEP}",
+						"{@creature Waspfolk Alfa|BEP}",
+						"{@creature Waspfolk Bombardero Arcano|BEP}",
+						"{@creature Waspfolk Inferior|BEP}",
+						"{@creature Waspfolk Subyugador|BEP}",
+						"{@creature Waspfolk Superior|BEP}"
+					]
+				}
+			]
+		}
+	]
+}

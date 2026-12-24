@@ -84,14 +84,13 @@ export class TagTestUrlLookup {
 			});
 			prereleaseIndexItems
 				.forEach(indexItem => this._addIndexItem(indexItem));
-
-			const brewIndexItems = await BrewUtil2.pGetSearchIndex({
-				id: secondaryIndexItem.at(-1).id,
-				isIncludeExtendedSourceInfo: true,
-			});
-			brewIndexItems
-				.forEach(indexItem => this._addIndexItem(indexItem));
 		}
+
+		const brewIndexItems = await BrewUtil2.pGetSearchIndex({
+			id: secondaryIndexItem.at(-1).id,
+			isIncludeExtendedSourceInfo: true,
+		});
+		brewIndexItems.forEach(indexItem => this._addIndexItem(indexItem));
 
 		for (const prop of [
 			// Partially search-indexed entities

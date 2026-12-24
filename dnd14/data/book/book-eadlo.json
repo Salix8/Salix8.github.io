@@ -1,0 +1,29 @@
+{
+	"data": [
+		{
+			"type": "section",
+			"name": "Bestiario",
+			"entries": [
+				{
+					"type": "list",
+					"columns": 2,
+					"style": "list-catalogue",
+					"items": [
+						"{@creature Akashi|eAdlO}",
+						"{@creature Asharitato|eAdlO}",
+						"{@creature Dakao Gami|eAdlO}",
+						"{@creature Egoshi|eAdlO}",
+						"{@creature Harrukin|eAdlO}",
+						"{@creature Hazuki Pakkoi|eAdlO}",
+						"{@creature Kyodan Adame|eAdlO}",
+						"{@creature Oge|eAdlO}",
+						"{@creature Samurais Goliat|eAdlO}",
+						"{@creature Tanato Gami|eAdlO}",
+						"{@creature Torduk|eAdlO}",
+						"{@creature Towashi|eAdlO}"
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,743 @@
+{
+	"data": [
+		{
+			"type": "section",
+			"name": "Razas",
+			"entries": [
+				{
+					"type": "list",
+					"columns": 3,
+					"style": "list-catalogue list-catalogue-groups",
+					"items": [
+						{
+							"type": "entries",
+							"entries": [
+								"{@race Bugfolk|Himo}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Bugfolk",
+									"isOpen": true,
+									"items": [
+										"{@race Bugfolk (Avispa)|Himo}",
+										"{@race Bugfolk (Escarabajo)|Himo}",
+										"{@race Bugfolk (Hormiga)|Himo}",
+										"{@race Bugfolk (Mantis)|Himo}",
+										"{@race Bugfolk (Polilla)|Himo}"
+									]
+								}
+							]
+						},
+						"{@race Demeris (Enano)|Himo}",
+						"{@race Dracónidos Feéricos|Himo}",
+						"{@race Elfo de Sangre|Himo}",
+						"{@race Hadas|Himo}",
+						"{@race Iluminado|Himo}",
+						"{@race Oni|Himo}",
+						"{@race Semi-Hada|Himo}",
+						"{@race Spirit folk|Himo}"
+					]
+				}
+			]
+		},
+		{
+			"type": "section",
+			"name": "Clases y subclases",
+			"entries": [
+				{
+					"type": "list",
+					"columns": 3,
+					"style": "list-catalogue list-catalogue-groups",
+					"items": [
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Alquimista|Himo}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Alquimista",
+									"isOpen": true,
+									"items": [
+										"{@subclass Antimagia|Alquimista|Himo|Himo|Alquimista Antimagia}",
+										"{@subclass Bombardero|Alquimista|Himo|Himo|Alquimista Bombardero}",
+										"{@subclass Chamán|Alquimista|Himo|Himo|Alquimista Chamán}",
+										"{@subclass Eterna Juventud|Alquimista|Himo|Himo|Alquimista de la Eterna Juventud}",
+										"{@subclass Transmutación|Alquimista|Himo|Himo|Alquimista de la Transmutación}",
+										"{@subclass Midas|Alquimista|Himo|Himo|Alquimista de Midas}",
+										"{@subclass Errático|Alquimista|Himo|Himo|Alquimista Errático}",
+										"{@subclass Sin Dios|Alquimista|Himo|Himo|Alquimista sin Dios}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Artificer|TCE}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Artificer",
+									"isOpen": true,
+									"items": [
+										"{@subclass Bladesmith|Artificer|TCE|Himo|Bladesmith}",
+										"{@subclass Demeri|Artificer|TCE|Himo|Demeri}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Barbarian|PHB}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Barbarian",
+									"isOpen": true,
+									"items": [
+										"{@subclass Berserker (Himo)|Barbarian|PHB|Himo|Camino del Berserker (Himo)}",
+										"{@subclass Filosofal|Barbarian|PHB|Himo|Camino Filosofal}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Bard|PHB}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Bard",
+									"isOpen": true,
+									"items": [
+										"{@subclass Skalds|Bard|PHB|Himo|Bardo del Colegio de los Skalds}",
+										"{@subclass Juego|Bard|PHB|Himo|Colegio del Juego}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Canalla|Himo}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Canalla",
+									"isOpen": true,
+									"items": [
+										"{@subclass Ludópata|Canalla|Himo|Himo|Ludópata}",
+										"{@subclass Matón|Canalla|Himo|Himo|Matón}",
+										"{@subclass Parkourista|Canalla|Himo|Himo|Parkourista}",
+										"{@subclass Ratero|Canalla|Himo|Himo|Ratero}",
+										"{@subclass Rioter|Canalla|Himo|Himo|Rioter}",
+										"{@subclass Virtuoso|Canalla|Himo|Himo|Virtuoso}",
+										"{@subclass Vándalo|Canalla|Himo|Himo|Vándalo}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Cleric|PHB}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Cleric",
+									"isOpen": true,
+									"items": [
+										"{@subclass Vacío|Cleric|PHB|Himo|Dominio del Vacío}",
+										"{@subclass Viaje|Cleric|PHB|Himo|Dominio del Viaje}",
+										"{@subclass Shintoísta|Cleric|PHB|Himo|Dominio Shintoísta}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Desangrador|Himo}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Desangrador",
+									"isOpen": true,
+									"items": [
+										"{@subclass Flagelante|Desangrador|Himo|Himo|Rito del Flagelante}",
+										"{@subclass Quebrantahuesos|Desangrador|Himo|Himo|Rito del Quebrantahuesos}",
+										"{@subclass Delirante|Desangrador|Himo|Himo|Rito Delirante}",
+										"{@subclass Pagano|Desangrador|Himo|Himo|Rito Pagano}",
+										"{@subclass Vampírico|Desangrador|Himo|Himo|Rito Vampírico}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Druid|PHB}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Druid",
+									"isOpen": true,
+									"items": [
+										"{@subclass Esporas (Himo)|Druid|PHB|Himo|Círculo de Esporas}",
+										"{@subclass Tierra (Corrección)|Druid|PHB|Himo|Círculo de la Tierra (Himo)}",
+										"{@subclass Espinas|Druid|PHB|Himo|Círculo de las Espinas}",
+										"{@subclass Salvaje|Druid|PHB|Himo|Círculo de lo Salvaje}",
+										"{@subclass Santería|Druid|PHB|Himo|Círculo de Santería}",
+										"{@subclass Bosque|Druid|PHB|Himo|Círculo del Bosque}",
+										"{@subclass Elemental|Druid|PHB|Himo|Círculo Elemental}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Experto Marcial|Himo}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Experto Marcial",
+									"isOpen": true,
+									"items": [
+										"{@subclass Armado|Experto Marcial|Himo|Himo|Armado}",
+										"{@subclass Blindado|Experto Marcial|Himo|Himo|Blindado}",
+										"{@subclass Bruto|Experto Marcial|Himo|Himo|Bruto}",
+										"{@subclass Inexpugnable|Experto Marcial|Himo|Himo|Inexpugnable}",
+										"{@subclass Yeoman|Experto Marcial|Himo|Himo|Yeoman}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Fighter|PHB}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Fighter",
+									"isOpen": true,
+									"items": [
+										"{@subclass Tribal|Fighter|PHB|Himo|Guerrero Tribal}",
+										"{@subclass Penitente|Fighter|PHB|Himo|Penitente}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Lexarca|Himo}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Lexarca",
+									"isOpen": true,
+									"items": [
+										"{@subclass Oro|Lexarca|Himo|Himo|Lengua de Oro}",
+										"{@subclass Plata|Lexarca|Himo|Himo|Lengua de Plata}",
+										"{@subclass Sangre|Lexarca|Himo|Himo|Lengua de Sangre}",
+										"{@subclass Serpiente|Lexarca|Himo|Himo|Lengua de Serpiente}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Monk|PHB}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Monk",
+									"isOpen": true,
+									"items": [
+										"{@subclass Buscabroncas|Monk|PHB|Himo|Vía del Buscabroncas}",
+										"{@subclass Hilador|Monk|PHB|Himo|Vía del Hilador}",
+										"{@subclass Pugilista|Monk|PHB|Himo|Vía del Pugilista}",
+										"{@subclass Wushu|Monk|PHB|Himo|Vía del Wushu}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Paladin|PHB}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Paladin",
+									"isOpen": true,
+									"items": [
+										"{@subclass Hishna|Paladin|PHB|Himo|Juramento de Magia Hishna}",
+										"{@subclass Pluma|Paladin|PHB|Himo|Juramento de Magia Pluma}",
+										"{@subclass Fey|Paladin|PHB|Himo|Juramento Fey}",
+										"{@subclass Salvaje|Paladin|PHB|Himo|Juramento Salvaje}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Payaso|Himo}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Payaso",
+									"isOpen": true,
+									"items": [
+										"{@subclass Bufones|Payaso|Himo|Himo|Circo de Bufones}",
+										"{@subclass Locura|Payaso|Himo|Himo|Circo de la Locura}",
+										"{@subclass Maravillas|Payaso|Himo|Himo|Circo de las Maravillas}",
+										"{@subclass Sangre|Payaso|Himo|Himo|Circo de Sangre}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Planeswalker|Himo}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Planeswalker",
+									"isOpen": true,
+									"items": [
+										"{@subclass Luz|Planeswalker|Himo|Himo|Vía de la Luz}",
+										"{@subclass Oscuridad|Planeswalker|Himo|Himo|Vía de la Oscuridad}",
+										"{@subclass Brumas|Planeswalker|Himo|Himo|Vía de las Brumas}",
+										"{@subclass Desconocido|Planeswalker|Himo|Himo|Vía de lo Desconocido}",
+										"{@subclass Sueños|Planeswalker|Himo|Himo|Vía de los Sueños}",
+										"{@subclass Bosque|Planeswalker|Himo|Himo|Vía del Bosque}",
+										"{@subclass Caos|Planeswalker|Himo|Himo|Vía del Caos}",
+										"{@subclass Fantasma|Planeswalker|Himo|Himo|Vía del Fantasma}",
+										"{@subclass Pecado|Planeswalker|Himo|Himo|Vía del Pecado}",
+										"{@subclass Elemental|Planeswalker|Himo|Himo|Vía Elemental}"
+									]
+								}
+							]
+						},
+						"{@class Ranger (Himo)|Himo}",
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Sorcerer|PHB}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Sorcerer",
+									"isOpen": true,
+									"items": [
+										"{@subclass Archifey|Sorcerer|PHB|Himo|Hechicero Archifey}",
+										"{@subclass Titiritero|Sorcerer|PHB|Himo|Hechicero Titiritero (o Demeri)}",
+										"{@subclass Vampírico|Sorcerer|PHB|Himo|Linaje Vampírico}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Warlock|PHB}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Warlock",
+									"isOpen": true,
+									"items": [
+										"{@subclass Archimago|Warlock|PHB|Himo|El Archimago}",
+										"{@subclass Dragón|Warlock|PHB|Himo|El Dragón}",
+										"{@subclass Parásito|Warlock|PHB|Himo|El Parásito}",
+										"{@subclass Quori|Warlock|PHB|Himo|El Quori}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"entries": [
+								"{@class Wizard|PHB}",
+								{
+									"type": "list",
+									"collapseLabel": "Opciones de Wizard",
+									"isOpen": true,
+									"items": [
+										"{@subclass Lich|Wizard|PHB|Himo|Lich}",
+										"{@subclass Oniromante|Wizard|PHB|Himo|Oniromante}"
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "section",
+			"name": "Trasfondos",
+			"entries": [
+				{
+					"type": "list",
+					"columns": 2,
+					"style": "list-catalogue",
+					"items": [
+						"{@background Adoptado por las Hadas|Himo}",
+						"{@background Amnésico|Himo}",
+						"{@background Amnésico (Variante)|Himo}",
+						"{@background Cazador|Himo}",
+						"{@background Cazador Abisal|Himo}",
+						"{@background Médico|Himo}",
+						"{@background Médico (Chamán)|Himo}",
+						"{@background Purificador de Presas|Himo}"
+					]
+				}
+			]
+		},
+		{
+			"type": "section",
+			"name": "Equipo",
+			"entries": [
+				{
+					"type": "list",
+					"columns": 3,
+					"style": "list-catalogue",
+					"items": [
+						"{@item Armadura de Aurumvorax|Himo}",
+						"{@item Armadura de Barlgura|Himo}",
+						"{@item Armadura de Bulette|Himo}",
+						"{@item Armadura de Carrion Crawler|Himo}",
+						"{@item Armadura de Cuero de Glabrezu|Himo}",
+						"{@item Armadura de Grick|Himo}",
+						"{@item Armadura de Remorhaz|Himo}",
+						"{@item Armadura de Rust Monster|Himo}",
+						"{@item Armadura de Xorn|Himo}",
+						"{@item Atanor|Himo}",
+						"{@item Botiquín|Himo}",
+						"{@item Bulbo de Planta Andante|Himo}",
+						"{@item Bulbo Psiónico|Himo}",
+						"{@item Bulbo ácido|Himo}",
+						"{@item Bō 1,5 m|Himo}",
+						"{@item Bō 1,8 m|Himo}",
+						"{@item Bō 2 m|Himo}",
+						"{@item Daga Larga|Himo}",
+						"{@item Diente de Hada|Himo}",
+						"{@item Escudo de Bulette|Himo}",
+						"{@item Escudo de Guardia|Himo}",
+						"{@item Escudo de Torre|Himo}",
+						"{@item Figura Ilusoria|Himo}",
+						"{@item Guadaña|Himo}",
+						"{@item Guan Dao|Himo}",
+						"{@item Guante de Hilador|Himo}",
+						"{@item Herramientas de Cazador|Himo}",
+						"{@item Herramientas de Tatuador|Himo}",
+						"{@item Hierbas Analgésicas|Himo}",
+						"{@item Hierbas Energéticas|Himo}",
+						"{@item Incienso Onírico|Himo}",
+						"{@item Kanabō|Himo}",
+						"{@item Katana|Himo}",
+						"{@item Kit de Embalsamador|Himo}",
+						"{@item Kit de Purificación de Toxinas|Himo}",
+						"{@item Kit de Torturador|Himo}",
+						"{@item Kusarigama|Himo}",
+						"{@item Meteor Hammer|Himo}",
+						"{@item Naginata|Himo}",
+						"{@item Poción de Humo Azul|Himo}",
+						"{@item Rodela|Himo}",
+						"{@item Sai|Himo}",
+						"{@item Sansetsukon|Himo}",
+						"{@item Tanto|Himo}",
+						"{@item Tessen (War Fan)|Himo}",
+						"{@item Trabuco|Himo}"
+					]
+				}
+			]
+		},
+		{
+			"type": "section",
+			"name": "Opciones de personalización",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Dotes",
+					"entries": [
+						{
+							"type": "list",
+							"columns": 3,
+							"style": "list-catalogue",
+							"items": [
+								"{@feat Apertura de Chakras|Himo}",
+								"{@feat Arcane Fighting|Himo}",
+								"{@feat Astral touched|Himo}",
+								"{@feat Canalización Poderosa|Himo}",
+								"{@feat Castle of Stone|Himo}",
+								"{@feat Combatiente Arriesgado|Himo}",
+								"{@feat Combatiente Ciego|Himo}",
+								"{@feat Competente en Rituales|Himo}",
+								"{@feat Consagrado|Himo}",
+								"{@feat Curandero Protector|Himo}",
+								"{@feat Enroque brumoso|Himo}",
+								"{@feat Héroe Eficaz|Himo}",
+								"{@feat Magia Armada|Himo}",
+								"{@feat Médico de Combate|Himo}",
+								"{@feat Placador Imparable|Himo}",
+								"{@feat Spellcasting Demoníaco|Himo}",
+								"{@feat Suave Defense|Himo}",
+								"{@feat Trampero|Himo}",
+								"{@feat Velocidad Versátil|Himo}",
+								"{@feat War touched|Himo}"
+							]
+						}
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Otras opciones y rasgos",
+					"entries": [
+						{
+							"type": "list",
+							"columns": 3,
+							"style": "list-catalogue",
+							"items": [
+								"{@optfeature Abismo|Himo}",
+								"{@optfeature Aceite Alquímico|Himo}",
+								"{@optfeature Acoso|Himo}",
+								"{@optfeature Agua de Ki|Himo}",
+								"{@optfeature Aliento químico|Himo}",
+								"{@optfeature Alma|Himo}",
+								"{@optfeature Alma Filosofal Embotellada|Himo}",
+								"{@optfeature Amplitud de Sentidos|Himo}",
+								"{@optfeature Anchor Howl|Himo}",
+								"{@optfeature Antagonizar|Himo}",
+								"{@optfeature Antimagia|Himo}",
+								"{@optfeature Antídoto|Himo}",
+								"{@optfeature Arena en el ojo|Himo}",
+								"{@optfeature Ascensión Sobrenatural|Himo}",
+								"{@optfeature Besar|Himo}",
+								"{@optfeature Block|Himo}",
+								"{@optfeature Bolsillo Mágico|Himo}",
+								"{@optfeature Bomba Aniquiladora|Himo}",
+								"{@optfeature Bomba de Escarcha|Himo}",
+								"{@optfeature Bomba de Fotones|Himo}",
+								"{@optfeature Bomba de Humo|Himo}",
+								"{@optfeature Bomba de Tinta|Himo}",
+								"{@optfeature Bomba Fétida Lv1|Himo}",
+								"{@optfeature Bomba Magnética|Himo}",
+								"{@optfeature Bomba Química|Himo}",
+								"{@optfeature Brebaje de Entendimiento|Himo}",
+								"{@optfeature Brochazo|Himo}",
+								"{@optfeature Broma Revienta-Tímpanos de Himo|Himo}",
+								"{@optfeature Bruto|Himo}",
+								"{@optfeature Carta no deseada|Himo}",
+								"{@optfeature Choque de carrera|Himo}",
+								"{@optfeature Chorro de Agua|Himo}",
+								"{@optfeature Cieno Transmutante|Himo}",
+								"{@optfeature Cloroformo|Himo}",
+								"{@optfeature Combustible Filosofal|Himo}",
+								"{@optfeature Compuesto Antiaéreo|Himo}",
+								"{@optfeature Condición|Himo}",
+								"{@optfeature Confeti|Himo}",
+								"{@optfeature Correa Maestra|Himo}",
+								"{@optfeature Cubeta de Ácido|Himo}",
+								"{@optfeature Cubierta de Invisibilidad|Himo}",
+								"{@optfeature Cubo en la puerta|Himo}",
+								"{@optfeature Cubo tras la puerta|Himo}",
+								"{@optfeature Curación|Himo}",
+								"{@optfeature Dando la nota|Himo}",
+								"{@optfeature Dedo en el ojo|Himo}",
+								"{@optfeature Deflect|Himo}",
+								"{@optfeature Desarmar|Himo}",
+								"{@optfeature Desarme|Himo}",
+								"{@optfeature Dolor|Himo}",
+								"{@optfeature Ecolocalización Arcana|Himo}",
+								"{@optfeature El Super-estribillo|Himo}",
+								"{@optfeature Elixir Animal|Himo}",
+								"{@optfeature Elixir curativo|Himo}",
+								"{@optfeature Elixir de Concentración|Himo}",
+								"{@optfeature Elixir de la vida|Himo}",
+								"{@optfeature Elixir de Quimerización|Himo}",
+								"{@optfeature Empujar|Himo}",
+								"{@optfeature Empujón|Himo}",
+								"{@optfeature Escupir|Himo}",
+								"{@optfeature Esencia Mágica Embotellada de Ruvyn|Himo}",
+								"{@optfeature Esencia Paralizante|Himo}",
+								"{@optfeature Esquiva Ensayada|Himo}",
+								"{@optfeature Fajo de cartas|Himo}",
+								"{@optfeature Fango cegador|Himo}",
+								"{@optfeature Filtro de Amor|Himo}",
+								"{@optfeature Frasco de Amoníaco|Himo}",
+								"{@optfeature Frasco de inmunidad|Himo}",
+								"{@optfeature Frasco de Velocidad|Himo}",
+								"{@optfeature Frasco de Veneno|Himo}",
+								"{@optfeature Gas lacrimógeno|Himo}",
+								"{@optfeature Ghoul|Himo}",
+								"{@optfeature Glucosa de Conservación|Himo}",
+								"{@optfeature Granada de Choque|Himo}",
+								"{@optfeature Grito de Guerra|Himo}",
+								"{@optfeature Guerra|Himo}",
+								"{@optfeature Hechizo Rúnico|Himo}",
+								"{@optfeature Hierro Líquido|Himo}",
+								"{@optfeature Hombre del Saco|Himo}",
+								"{@optfeature Inconsciencia|Himo}",
+								"{@optfeature Infierno|Himo}",
+								"{@optfeature Investment of the Chain Master (Himo)|Himo}",
+								"{@optfeature Jaula|Himo}",
+								"{@optfeature Lanzar 1d20|Himo}",
+								"{@optfeature Levitar|Himo}",
+								"{@optfeature Lichdom|Himo}",
+								"{@optfeature Licor Relajante|Himo}",
+								"{@optfeature Licor Salvaje|Himo}",
+								"{@optfeature Locura|Himo}",
+								"{@optfeature Lucha Hiriente|Himo}",
+								"{@optfeature Malabares|Himo}",
+								"{@optfeature Manto Nocturno|Himo}",
+								"{@optfeature Mente Psiónica|Himo}",
+								"{@optfeature Mil y una risas|Himo}",
+								"{@optfeature Momento incómodo|Himo}",
+								"{@optfeature Moneda al aire|Himo}",
+								"{@optfeature Muerte|Himo}",
+								"{@optfeature Navajazo|Himo}",
+								"{@optfeature Nota de Distracción|Himo}",
+								"{@optfeature Obediencia|Himo}",
+								"{@optfeature Ojos de Reptil|Himo}",
+								"{@optfeature Oleada|Himo}",
+								"{@optfeature Pact of the Chain (Himo)|Himo}",
+								"{@optfeature Pacto de los Sentidos|Himo}",
+								"{@optfeature Palmada Eléctrica|Himo}",
+								"{@optfeature Partner's Shield|Himo}",
+								"{@optfeature Pasar por el aro|Himo}",
+								"{@optfeature Pasar por encima|Himo}",
+								"{@optfeature Patada en el estómago|Himo}",
+								"{@optfeature Patada voladora|Himo}",
+								"{@optfeature Paz|Himo}",
+								"{@optfeature Percepción Arcana|Himo}",
+								"{@optfeature Perdición|Himo}",
+								"{@optfeature Pociones Vinculantes|Himo}",
+								"{@optfeature Poción de Control Mental|Himo}",
+								"{@optfeature Poción de Drenaje Arcano|Himo}",
+								"{@optfeature Poción de Fango|Himo}",
+								"{@optfeature Poción de Gargantúa|Himo}",
+								"{@optfeature Poción de Lavado Mental|Himo}",
+								"{@optfeature Poción Energizante|Himo}",
+								"{@optfeature Poción Explosiva|Himo}",
+								"{@optfeature Poción Famélica|Himo}",
+								"{@optfeature Poción Luminiscente|Himo}",
+								"{@optfeature Poción Multijugos|Himo}",
+								"{@optfeature Potencia Animal de Drasus|Himo}",
+								"{@optfeature Proporciones cómicas|Himo}",
+								"{@optfeature Proyectil Efervescente|Himo}",
+								"{@optfeature Quieto|Himo}",
+								"{@optfeature Repetidor de Locura|Himo}",
+								"{@optfeature Resistencia|Himo}",
+								"{@optfeature Revivir|Himo}",
+								"{@optfeature Rugido|Himo}",
+								"{@optfeature Sacar pecho|Himo}",
+								"{@optfeature Shield Fighting|Himo}",
+								"{@optfeature Shock|Himo}",
+								"{@optfeature Someter|Himo}",
+								"{@optfeature Sonata Multitudinaria|Himo}",
+								"{@optfeature Suero de la verdad|Himo}",
+								"{@optfeature Tartazo|Himo}",
+								"{@optfeature Tintazo|Himo}",
+								"{@optfeature Ungüento Antimagia|Himo}",
+								"{@optfeature Ungüento Elemental|Himo}",
+								"{@optfeature Vapores del Nirvana|Himo}",
+								"{@optfeature Veneno Lento|Himo}",
+								"{@optfeature Verdad/Mentira|Himo}",
+								"{@optfeature Vial de Crecimiento|Himo}",
+								"{@optfeature Vida|Himo}",
+								"{@optfeature Viento|Himo}",
+								"{@optfeature Vinagre Debilitador|Himo}",
+								"{@optfeature Visión más allá del Subsuelo|Himo}",
+								"{@optfeature Voice of the Chain Master (Himo)|Himo}",
+								"{@optfeature Zancadilla|Himo}",
+								"{@optfeature ¡A cubierto!|Himo}",
+								"{@optfeature ¡Que le corten la cabeza!|Himo}",
+								"{@optfeature ¡Vamos chicos!|Himo}",
+								"{@optfeature ¿Por qué no te metes con alguien de tu tamaño?|Himo}",
+								"{@optfeature ¿Seguro?|Himo}",
+								"{@optfeature Ácido Corrosivo|Himo}",
+								"{@optfeature Ácido de Mercurio|Himo}"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "section",
+			"name": "Conjuros",
+			"entries": [
+				{
+					"type": "list",
+					"columns": 2,
+					"style": "list-catalogue",
+					"items": [
+						"{@spell Detect Thoughts (Rework)|Himo}",
+						"{@spell Drawmij's Instant Summons (Rework)|Himo}",
+						"{@spell Enervation (Rework)|Himo}",
+						"{@spell Etherealness (Rework)|Himo}",
+						"{@spell Goodberry (Rework)|Himo}",
+						"{@spell Jump (Rework)|Himo}",
+						"{@spell Levitate (Rework)|Himo}",
+						"{@spell Sending (Rework)|Himo}",
+						"{@spell Witch Bolt (Rework)|Himo}"
+					]
+				}
+			]
+		},
+		{
+			"type": "section",
+			"name": "Condiciones y enfermedades",
+			"entries": [
+				{
+					"type": "list",
+					"columns": 3,
+					"style": "list-catalogue",
+					"items": [
+						"{@condition Dazed|Himo}",
+						"{@condition Sangrado|Himo}",
+						"{@disease Aeromonosis|Himo}",
+						"{@disease Anemia|Himo}",
+						"{@disease Apendicitis|Himo}",
+						"{@disease Ataque de Ansiedad|Himo}",
+						"{@disease Caosfágia|Himo}",
+						"{@disease Depresión|Himo}",
+						"{@disease Escorbuto|Himo}",
+						"{@disease Fiebre de Infección|Himo}",
+						"{@disease Fiebre de las Alcantarillas|Himo}",
+						"{@disease Fiebre del Oro|Himo}",
+						"{@disease Fiebre Ghoul|Himo}",
+						"{@disease Fiebres Invernales|Himo}",
+						"{@disease Fractura|Himo}",
+						"{@disease Gangrena|Himo}",
+						"{@disease Golpe de Calor|Himo}",
+						"{@disease Hipo Arcano|Himo}",
+						"{@disease Hipotermia|Himo}",
+						"{@disease Indigestión|Himo}",
+						"{@disease Lepra|Himo}",
+						"{@disease Malaria|Himo}",
+						"{@disease Peste|Himo}",
+						"{@disease Pulmones Sucios|Himo}",
+						"{@disease Rabia|Himo}",
+						"{@disease Salmonela|Himo}",
+						"{@disease Sarna|Himo}",
+						"{@disease Sida|Himo}",
+						"{@disease Síndrome de Abstinencia|Himo}",
+						"{@disease Tifus|Himo}",
+						"{@disease Trastorno de Estrés Postraumático|Himo}",
+						"{@disease Tuberculosis|Himo}",
+						"{@disease Tétanos|Himo}",
+						"{@disease Viruela|Himo}"
+					]
+				}
+			]
+		},
+		{
+			"type": "section",
+			"name": "Tablas",
+			"entries": [
+				{
+					"type": "list",
+					"items": [
+						"{@table Modron|Himo}",
+						"{@table Slaad|Himo}",
+						"{@table Wild Magic|Himo}"
+					]
+				}
+			]
+		}
+	]
+}

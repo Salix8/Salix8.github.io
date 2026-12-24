@@ -1,0 +1,16 @@
+{
+	"data": [
+		{
+			"type": "section",
+			"name": "Bestiario",
+			"entries": [
+				{
+					"type": "list",
+					"items": [
+						"{@creature Deepwing|CdU}"
+					]
+				}
+			]
+		}
+	]
+}

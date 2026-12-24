@@ -1204,6 +1204,10 @@ globalThis.Renderer = class {
 		const start = (entry.start ?? 1) + (entry.name ? -1 : 0);
 		const tag = start !== 1 ? "ol" : "ul";
 		const cssClasses = this._renderList_getListCssClasses(entry, textStack, meta, options);
+		if (entry.collapseLabel) {
+			const label = entry.collapseLabel.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+			textStack[0] += `<details class="ve-rd__list-disclosure"${entry.isOpen ? " open" : ""}><summary><span class="ve-rd__list-disclosure-label">${label}</span></summary>`;
+		}
 		textStack[0] += `<${tag} ${cssClasses ? `class="${cssClasses}"` : ""} ${start !== 1 ? `start="${start}"` : ""}>`;
 		if (entry.name) textStack[0] += `<li class="ve-rd__list-name">${this.render({type: "inline", entries: [entry.name]})}</li>`;
 		const isListHang = entry.style && entry.style.split(" ").includes("list-hang");
@@ -1222,6 +1226,7 @@ globalThis.Renderer = class {
 			if (item.type !== "list") textStack[0] += "</li>";
 		}
 		textStack[0] += `</${tag}>`;
+		if (entry.collapseLabel) textStack[0] += "</details>";
 	}
 
 	_getPtExpandCollapse () {

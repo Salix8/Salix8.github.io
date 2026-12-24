@@ -9,6 +9,7 @@
 	"scripts": {
 		"version-bump": "npm version -m \"chore(version): bump\"",
 		"gen": "node node/generate-all.js",
+		"gen:homebrew-books": "node node/generate-homebrew-books.js && node node/generate-nav-adventure-book-index.js",
 		"gen:search-index": "node node/generate-search-index.js",
 		"gen:search-index:minified": "node node/generate-search-index.js --minify",
 		"gen:pages": "node node/generate-pages.js",

@@ -1,0 +1,157 @@
+{
+	"data": [
+		{
+			"type": "section",
+			"name": "Conjuros",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Trucos",
+					"entries": [
+						{
+							"type": "list",
+							"items": [
+								"{@spell Adivinación Menor|GdR}",
+								"{@spell Graffiti Arcano|GdR}",
+								"{@spell Herir|GdR}",
+								"{@spell Impulso|GdR}",
+								"{@spell Ramo Mágico|GdR}"
+							]
+						}
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Nivel 1",
+					"entries": [
+						{
+							"type": "list",
+							"columns": 2,
+							"style": "list-catalogue",
+							"items": [
+								"{@spell Cauterizar|GdR}",
+								"{@spell Conjuro no Letal|GdR}",
+								"{@spell Danza de las Herramientas|GdR}",
+								"{@spell Dispersal|GdR}",
+								"{@spell Fuga del Cobarde|GdR}",
+								"{@spell Hush|GdR}",
+								"{@spell Inscripción Diplomática|GdR}",
+								"{@spell Luz de Luna|GdR}",
+								"{@spell Tocón de Elfo|GdR}",
+								"{@spell Toque de Sune|GdR}"
+							]
+						}
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Nivel 2",
+					"entries": [
+						{
+							"type": "list",
+							"columns": 2,
+							"style": "list-catalogue",
+							"items": [
+								"{@spell Amplificación|GdR}",
+								"{@spell Covering|GdR}",
+								"{@spell Domo de Protección|GdR}",
+								"{@spell Jugarreta de Lum|GdR}",
+								"{@spell Mano de Gond|GdR}",
+								"{@spell Ojos de Oghma|GdR}",
+								"{@spell Protección Ácida|GdR}",
+								"{@spell Raíces|GdR}",
+								"{@spell Sonata Atrayente|GdR}",
+								"{@spell Sueño de Selûne|GdR}"
+							]
+						}
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Nivel 3",
+					"entries": [
+						{
+							"type": "list",
+							"items": [
+								"{@spell Cabaña Instantánea de Leomund|GdR}",
+								"{@spell Canción Táctica|GdR}",
+								"{@spell Hemorragia|GdR}",
+								"{@spell Lacrim Vita|GdR}",
+								"{@spell Ojo de Halcón|GdR}",
+								"{@spell Restaurar Mente|GdR}",
+								"{@spell Ritual Funerario de Zackie|GdR}"
+							]
+						}
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Nivel 4",
+					"entries": [
+						{
+							"type": "list",
+							"items": [
+								"{@spell Juicio de Selûne|GdR}"
+							]
+						}
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Nivel 5",
+					"entries": [
+						{
+							"type": "list",
+							"items": [
+								"{@spell Espíritu del Sauce|GdR}",
+								"{@spell Ira del Árbol|GdR}",
+								"{@spell Melodía Exhultante|GdR}",
+								"{@spell Negar la Muerte|GdR}",
+								"{@spell Nudo de Nyx|GdR}",
+								"{@spell Precio del Alma|GdR}"
+							]
+						}
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Nivel 7",
+					"entries": [
+						{
+							"type": "list",
+							"items": [
+								"{@spell Amnesia Negra|GdR}"
+							]
+						}
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Nivel 9",
+					"entries": [
+						{
+							"type": "list",
+							"items": [
+								"{@spell Trueno de los Dioses|GdR}"
+							]
+						}
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Nivel 10",
+					"entries": [
+						{
+							"type": "list",
+							"items": [
+								"{@spell Domo Impenetrable|GdR}",
+								"{@spell Filacteria|GdR}",
+								"{@spell Muro de Frontera|GdR}"
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

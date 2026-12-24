@@ -1,0 +1,38 @@
+{
+	"data": [
+		{
+			"type": "section",
+			"name": "Bestiario",
+			"entries": [
+				{
+					"type": "list",
+					"columns": 3,
+					"style": "list-catalogue",
+					"items": [
+						"{@creature Agustin|Myc}",
+						"{@creature Alvyn Glittergem|Myc}",
+						"{@creature Ave muda warlock|Myc}",
+						"{@creature Gar Crostorm|Myc}",
+						"{@creature Hydia Crostorm|Myc}",
+						"{@creature Hûra el gracioso, Asesino abrasador de los merodeadores|Myc}",
+						"{@creature Jon Silvercrest|Myc}",
+						"{@creature Krivkrin criruun|Myc}",
+						"{@creature Kynthia Aure|Myc}",
+						"{@creature Moik Possesion|Myc}",
+						"{@creature Nolan|Myc}",
+						"{@creature Olog-Hai|Myc}",
+						"{@creature Orco arquero|Myc}",
+						"{@creature Orco chaman|Myc}",
+						"{@creature Orco de las montañas|Myc}",
+						"{@creature Orco domador|Myc}",
+						"{@creature Rakra|Myc}",
+						"{@creature Takra el piadoso, Domador de los agrestes|Myc}",
+						"{@creature Xica Possesion|Myc}",
+						"{@creature Zobil|Myc}",
+						"{@creature Úrzul Cuchilla de cráneo, Exterminador de los merodeadores|Myc}"
+					]
+				}
+			]
+		}
+	]
+}

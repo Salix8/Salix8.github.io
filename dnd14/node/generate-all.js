@@ -9,6 +9,7 @@ async function main () {
 	await import("./generate-subclass-lookup.js");
 	await (await import("./generate-variantrules-data.js")).default;
 	await (await import("./generate-spell-source-lookup.js")).default;
+	(await import("./generate-homebrew-books.js")).generateHomebrewBooks();
 	await import("./generate-nav-adventure-book-index.js");
 	await import("./generate-all-maps.js");
 	await import("./generate-pages.js");

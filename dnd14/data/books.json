@@ -10327,6 +10327,115 @@
 					"name": "Credits"
 				}
 			]
+		},
+		{
+			"name": "Cuaderno de Himo",
+			"id": "Himo",
+			"source": "Himo",
+			"group": "homebrew",
+			"contents": [
+				{
+					"name": "Razas"
+				},
+				{
+					"name": "Clases y subclases"
+				},
+				{
+					"name": "Trasfondos"
+				},
+				{
+					"name": "Equipo"
+				},
+				{
+					"name": "Opciones de personalización"
+				},
+				{
+					"name": "Conjuros"
+				},
+				{
+					"name": "Condiciones y enfermedades"
+				},
+				{
+					"name": "Tablas"
+				}
+			]
+		},
+		{
+			"name": "Grimorio de Ruvyn",
+			"id": "GdR",
+			"source": "GdR",
+			"group": "homebrew",
+			"contents": [
+				{
+					"name": "Conjuros"
+				}
+			]
+		},
+		{
+			"name": "Bugfolk Expansion Pack",
+			"id": "BEP",
+			"source": "BEP",
+			"group": "homebrew",
+			"contents": [
+				{
+					"name": "Bestiario"
+				}
+			]
+		},
+		{
+			"name": "Compendio del Underdark",
+			"id": "CdU",
+			"source": "CdU",
+			"group": "homebrew",
+			"contents": [
+				{
+					"name": "Bestiario"
+				}
+			]
+		},
+		{
+			"name": "el Acero de los Oni",
+			"id": "eAdlO",
+			"source": "eAdlO",
+			"group": "homebrew",
+			"contents": [
+				{
+					"name": "Bestiario"
+				}
+			]
+		},
+		{
+			"name": "Humanoid Adventurer's Guild",
+			"id": "CC",
+			"source": "CC",
+			"group": "homebrew",
+			"contents": [
+				{
+					"name": "Bestiario"
+				}
+			]
+		},
+		{
+			"name": "Bestiario de Armin",
+			"id": "BdA",
+			"source": "BdA",
+			"group": "homebrew",
+			"contents": [
+				{
+					"name": "Bestiario"
+				}
+			]
+		},
+		{
+			"name": "Mycorrhiza",
+			"id": "Myc",
+			"source": "Myc",
+			"group": "homebrew",
+			"contents": [
+				{
+					"name": "Bestiario"
+				}
+			]
 		}
 	]
 }

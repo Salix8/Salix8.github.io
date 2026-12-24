@@ -944,6 +944,8 @@ async function main () {
 	console.time(TIME_TAG);
 
 	ut.patchLoadJson();
+	// Published books can link to the same local homebrew that the browser preloads.
+	await BrewUtil2._pGetBrew_pGetLocalBrew_();
 	if (params.fileAdditional) {
 		await PrereleaseUtil.pSetCustomUrl(params.prereleaseRoot);
 		await BrewUtil2.pSetCustomUrl(params.homebrewRoot);

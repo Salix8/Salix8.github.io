@@ -315,6 +315,88 @@ Renderer
 				}
 			}
 
+			&list-catalogue {
+				column-width: 13rem;
+
+				@media screen and (width <= #{vars.$width-screen-sm}) {
+					column-width: auto;
+					column-count: 1;
+				}
+			}
+
+			&list-catalogue-groups {
+				> .ve-rd__li > a,
+				> .ve-rd__li > .ve-rd__b > p:first-child {
+					display: flex;
+					align-items: center;
+					min-height: 2.25rem;
+					margin: 0;
+					font-weight: 600;
+				}
+
+				> .ve-rd__li > .ve-rd__b {
+					position: relative;
+
+					> p:first-child {
+						padding-inline-end: 2.5rem;
+					}
+				}
+			}
+
+			&list-disclosure {
+				> summary {
+					position: absolute;
+					inset-block-start: 0;
+					inset-inline-end: 0;
+					display: grid;
+					place-items: center;
+					width: 2.25rem;
+					height: 2.25rem;
+					border-radius: 0.35rem;
+					list-style: none;
+					cursor: pointer;
+
+					&::-webkit-details-marker {
+						display: none;
+					}
+
+					&::before {
+						content: "";
+						width: 0.45rem;
+						height: 0.45rem;
+						border: solid currentColor;
+						border-width: 0 2px 2px 0;
+						transform: rotate(-45deg);
+					}
+
+					&:hover {
+						background-color: color-mix(in srgb, currentColor 12%, transparent);
+					}
+
+					&:focus-visible {
+						outline: 2px solid currentColor;
+						outline-offset: 2px;
+					}
+				}
+
+				&[open] > summary::before {
+					transform: rotate(45deg);
+				}
+
+				> .ve-rd__list {
+					margin: 0 0 0.4rem 0.35rem;
+				}
+			}
+
+			&list-disclosure-label {
+				position: absolute;
+				width: 1px;
+				height: 1px;
+				overflow: hidden;
+				clip-path: inset(50%);
+				white-space: nowrap;
+			}
+
 			&list-hang-subtrait {
 				padding: 0;
 				list-style: none;
