@@ -59,6 +59,36 @@
 		display: flex;
 		justify-content: space-between;
 		margin-bottom: 3px;
+
+		&:has(> .dm-init__resources:not([hidden])) {
+			flex-wrap: wrap;
+
+			> .dm-init__row-lhs {
+				flex: 1 1 0;
+			}
+		}
+
+		[hidden] {
+			display: none;
+		}
+	}
+
+	.dm-init__resources {
+		flex: 0 0 100%;
+		min-width: 0;
+		overflow-wrap: anywhere;
+
+		> div:not([hidden], :empty) {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.4rem 1rem;
+			padding: 0.3rem;
+		}
+
+		button {
+			touch-action: manipulation;
+			user-select: none;
+		}
 	}
 
 	.dm-init__row-lhs,

@@ -237,6 +237,7 @@ const PROPORDER_MONSTER = [
 	"legendaryHeader",
 	"legendaryActions",
 	"legendaryActionsLair",
+	"salixResources",
 	"legendary",
 	"mythicHeader",
 	"mythic",

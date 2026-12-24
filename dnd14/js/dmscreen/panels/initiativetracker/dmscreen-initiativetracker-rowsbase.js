@@ -88,6 +88,7 @@ export class RenderableCollectionRowDataBase extends RenderableCollectionAsyncGe
 		this._pPopulateRow_hp({comp, wrpRhs, fnsCleanup});
 		this._pPopulateRow_initiative({comp, wrpRhs});
 		this._pPopulateRow_btns({comp, entity, wrpRhs});
+		this._pPopulateRow_resources?.({comp, wrpRow, wrpLhs, mon});
 
 		return {
 			cbOnTurnStart: ({state, direction}) => {

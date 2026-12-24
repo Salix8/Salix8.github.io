@@ -1,3 +1,4 @@
+import {CreatureResources} from "../../../creature-resources.js";
 import {
 	INITIATIVE_APPLICABILITY_NOT_APPLICABLE,
 	InitiativeTrackerStatColumnFactory,
@@ -152,6 +153,7 @@ export class InitiativeTrackerRowStateBuilderActive extends _InitiativeTrackerRo
 			ordinal = null,
 			rowStatColData = null,
 			conditions = null,
+			resources = null,
 		} = {},
 	) {
 		const isMon = !!(name && source);
@@ -211,6 +213,7 @@ export class InitiativeTrackerRowStateBuilderActive extends _InitiativeTrackerRo
 				hpMax,
 				initiative,
 				ordinal,
+				resources: resources ?? CreatureResources.create(CreatureResources.getDefinitions(mon)),
 				rowStatColData: rowStatColData ?? [],
 				conditions: conditions ?? [],
 			},

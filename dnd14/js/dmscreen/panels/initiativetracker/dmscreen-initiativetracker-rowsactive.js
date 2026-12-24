@@ -1,3 +1,5 @@
+import {CreatureResources} from "../../../creature-resources.js";
+import {renderRowResources} from "../../../creature-resources-ui.js";
 import {
 	IS_PLAYER_VISIBLE_ALL,
 	IS_PLAYER_VISIBLE_NONE,
@@ -42,6 +44,10 @@ class _RenderableCollectionRowDataActive extends RenderableCollectionRowDataBase
 	}
 
 	/* ----- */
+
+	_pPopulateRow_resources (args) {
+		renderRowResources(args);
+	}
 
 	_pPopulateRow_monster ({comp, wrpLhs, isMon, mon, fluff}) {
 		if (!isMon) return;
@@ -100,6 +106,7 @@ class _RenderableCollectionRowDataActive extends RenderableCollectionRowDataBase
 							hpMax: hpMax,
 							initiative,
 							ordinal: Math.max(...similarCreatureRows.map(row => row.entity.ordinal)) + 1,
+							resources: isRollNew ? null : CreatureResources.create(comp._state.resources ?? CreatureResources.getDefinitions(mon)),
 							rowStatColData: isRollNew ? this._rowStateBuilder._getInitialRowStatColData({mon, fluff}) : MiscUtil.copyFast(comp._state.rowStatColData),
 							conditions: [],
 						}),
@@ -325,7 +332,11 @@ class _RenderableCollectionRowDataActive extends RenderableCollectionRowDataBase
 				});
 		}
 
-		rowsActive.forEach(({entity}) => entity.isActive = false);
+		// The initial active group can have been selected before the tracker was saved.
+		rowsActive.forEach(({entity}) => {
+			if (entity.resources?.length) entity.resourceRound ??= this._comp._state.round;
+			entity.isActive = false;
+		});
 
 		const ixLastActive = rows.indexOf(rowsActive.last());
 		const ixNextActive = ixLastActive + 1 < rows.length ? ixLastActive + 1 : 0;
@@ -368,9 +379,14 @@ class _RenderableCollectionRowDataActive extends RenderableCollectionRowDataBase
 		if (!initialShiftInfo) return;
 		const {isRoundStart, rows} = initialShiftInfo;
 
-		if (direction !== InitiativeTrackerConst.DIR_FORWARDS || !isRoundStart || !this._comp._state.isRerollInitiativeEachRound) return this._comp._state[this._prop] = rows;
-
-		this._comp._state[this._prop] = await this._pDoShiftActiveRow_pDoRerollAndShift({direction, rows});
+		const isForward = direction === InitiativeTrackerConst.DIR_FORWARDS;
+		// Apply recovery only to the final turn order, after any initiative reroll.
+		const nextRows = isForward && isRoundStart && this._comp._state.isRerollInitiativeEachRound
+			? await this._pDoShiftActiveRow_pDoRerollAndShift({direction, rows})
+			: rows;
+		if (!isForward && isRoundStart && this._comp._state.round > 1) --this._comp._state.round;
+		if (isForward) nextRows.filter(it => it.entity.isActive).forEach(it => CreatureResources.startTurn(it.entity, this._comp._state.round));
+		this._comp._state[this._prop] = nextRows;
 	}
 
 	/* -------------------------------------------- */

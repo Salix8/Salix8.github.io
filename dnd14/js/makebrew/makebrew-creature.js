@@ -1,3 +1,4 @@
+import {getBuilderResourceButton} from "../creature-resources-ui.js";
 import {BuilderBase} from "./makebrew-builder-base.js";
 import {BuilderUi} from "./makebrew-builderui.js";
 import {AttachedItemTag, CreatureSavingThrowTagger, DamageTypeTag, DragonAgeTag, LanguageTag, MiscTag, RechargeConvert, SenseFilterTag, SpellcastingTraitConvert, SpellcastingTypeTag, TagCreatureSubEntryInto, TagDc, TagHit, TagImmResVulnConditional, TraitActionTag} from "../converter/converterutils-creature.js";
@@ -791,6 +792,9 @@ export class CreatureBuilder extends BuilderBase {
 		BuilderUi.getStateIptEntries("Mythic Action Intro", cb, this._state, {}, "mythicHeader").vee.appendTo(abilTab.wrpTab);
 		this.__getMythicActionInput(cb).vee.appendTo(abilTab.wrpTab);
 		this.__getVariantInput(cb).vee.appendTo(abilTab.wrpTab);
+		const [rowResources, innerResources] = BuilderUi.getLabelledRowTuple("Usos y recargas");
+		innerResources.append(getBuilderResourceButton(this._state, cb));
+		abilTab.wrpTab.append(rowResources);
 
 		// GEAR
 		this.__getGearInput(cb).vee.appendTo(tabGear.wrpTab);

@@ -51,6 +51,8 @@ export class InitiativeTrackerRowDataSerializer extends InitiativeTrackerDataSer
 		"entity.isActive": "a",
 		"entity.source": "s",
 		"entity.conditions": "c",
+		"entity.resources": "uses",
+		"entity.resourceRound": "usesRound",
 		"entity.isPlayerVisible": "v",
 
 		// region Used by player tracker

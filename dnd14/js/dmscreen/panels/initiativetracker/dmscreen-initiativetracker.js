@@ -1,3 +1,4 @@
+import {getRestButton} from "../../../creature-resources-ui.js";
 import {InitiativeTrackerConst} from "./dmscreen-initiativetracker-consts.js";
 import {InitiativeTrackerNetworking} from "./dmscreen-initiativetracker-networking.js";
 import {InitiativeTrackerSettings} from "./dmscreen-initiativetracker-settings.js";
@@ -418,6 +419,7 @@ class InitiativeTrackerComponent extends BaseComponent {
 				</div>
 				<div class="ve-btn-group">${btnSetPrevActive}${btnSetNextActive}</div>
 				${iptRound}
+				${getRestButton(this)}
 			</div>
 
 			${this._render_getWrpButtonsSort()}
