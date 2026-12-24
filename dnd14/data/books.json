@@ -1,6 +1,17 @@
 {
 	"book": [
 		{
+			"name": "Forgotten Unearthed Arcana",
+			"id": "FUA",
+			"source": "FUA",
+			"group": "homebrew",
+			"contents": [
+				{
+					"name": "Races"
+				}
+			]
+		},
+		{
 			"name": "Player's Handbook",
 			"id": "PHB",
 			"source": "PHB",

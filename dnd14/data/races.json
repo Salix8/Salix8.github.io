@@ -7,6 +7,89 @@
 	},
 	"race": [
 		{
+			"name": "Dendra",
+			"source": "FUA",
+			"creatureTypes": [
+				"humanoid",
+				"plant"
+			],
+			"creatureTypesEntry": {
+				"type": "item",
+				"name": "Creature Type:",
+				"entry": "Humanoid and Plant"
+			},
+			"ability": [
+				{
+					"con": 2
+				}
+			],
+			"speed": 20,
+			"languageProficiencies": [
+				{
+					"common": true
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Age",
+					"entries": [
+						"A Dendra reaches physical maturity at about the same age as humans, but have lifespans that can reach well over 1000 years."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Alignment",
+					"entries": [
+						"Dendra tend to be good natured, but are not known to offer help to others before gaining positive rapport."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Undeterred Movement",
+					"entries": [
+						"Your movement speed is unaffected by difficult terrain caused by plants, roots, rocks, uneven dirt, or other natural debris—magical or otherwise."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Take Root",
+					"entries": [
+						"As an action, you can extend roots into the surface you're standing on, gaining the benefit of the Dodge action as you twist and contort yourself to anchor yourself to the ground. When you take root, all spaces within 5 feet (including the space you occupy) become difficult terrain for one hour. While rooted, your speed is always 0, and you cannot be pushed, pulled, or otherwise moved without the aid of magic that would teleport you (or the ground to which you're rooted) to another location. While rooted, you are immune to the Prone condition. You can remain rooted for up to one hour, but you can end it as a bonus action. You remain rooted even if you are incapacitated, though you are separated from your roots if you take 100 Slashing damage or if you change form (such as with the Polymorph spell), unless the new form is a Plant.",
+						"After taking root, you can't use this ability again until you complete a short or long rest."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Photosynthesis",
+					"entries": [
+						"If you are exposed to direct or indirect sunlight for 2 hours, you are nourished as though you had eaten a hearty meal."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Taproots",
+					"entries": [
+						"If you remain rooted on a natural surface for a full hour, you are quenched as though you have had your fill of water."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Regrowth",
+					"entries": [
+						"When you use the Take Root action, you regrow any lost limbs. The spell {@spell plant growth} (1 action version) will also regrow any lost limbs. Additionally, you can use an action to sever one of your own limbs, dealing 5 damage to yourself. The severed limb becomes a piece of nonmagical wood in the exact shape it had when severed. If used as a weapon, the limb of a Treefolk is a {@item greatclub|phb}, and the limb of a Shrubkin, Bloomling, or Spriggan is a {@item club|phb}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Languages",
+					"entries": [
+						"You can speak, read, and write Common and Dendra, a dialect of Sylvan that can only be understood by non-Dendra if spoken very slowly."
+					]
+				}
+			]
+		},
+		{
 			"name": "Demeris (Enano)",
 			"source": "Himo",
 			"ability": [
@@ -12524,6 +12607,323 @@
 		}
 	],
 	"subrace": [
+		{
+			"name": "Treefolk",
+			"source": "FUA",
+			"raceName": "Dendra",
+			"raceSource": "FUA",
+			"ability": [
+				{
+					"str": 1
+				}
+			],
+			"size": [
+				"M"
+			],
+			"hasFluffImages": true,
+			"resist": [
+				"bludgeoning"
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Barkskin",
+					"entries": [
+						"Your AC can't be less than 16. You can gain the benefit of wearing armor or using shields as normal. Your tough bark grants resistance to Bludgeoning damage."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Powerful Build",
+					"entries": [
+						"You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Rooted Combatant",
+					"entries": [
+						"When you use the Take Root action, you cause your roots to slam into any creatures standing on them, causing the Restrained condition until the start of your next turn and dealing 1d6 Bludgeoning damage on a failed Strength save. The DC for this saving throw equals 8 + your Constitution modifier + your proficiency bonus. You can use an action to perform this attack while you remain rooted.",
+						"This damage becomes magical and increases by 1d6 at 5th level (2d6), 11th level (3d6), and 17th level (4d6).",
+						"Additionally, while you are rooted, you gain a reach of 5 feet for melee weapon attacks, melee spell attacks, and abilities and spells with a range of touch."
+					]
+				}
+			]
+		},
+		{
+			"name": "Shrubkin",
+			"source": "FUA",
+			"raceName": "Dendra",
+			"raceSource": "FUA",
+			"ability": [
+				{
+					"wis": 1
+				}
+			],
+			"size": [
+				"S"
+			],
+			"hasFluffImages": true,
+			"skillProficiencies": [
+				{
+					"nature": true,
+					"medicine": true
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Nature's Fury",
+					"entries": [
+						"You know the {@spell magic stone|XGE} cantrip (though instead of enchanting pebbles, you enchant acorns) or the {@spell thorn whip} cantrip. Constitution is the spellcasting ability for this spell."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Nature's Bounty",
+					"entries": [
+						"Every morning at dawn, 10 Goodberries (as per the {@spell goodberry} spell) appear on your branches, vines, or stem. One goodberry can be picked and eaten as an action by yourself or by a creature standing within 5 feet. You can avoid another creature picking a Goodberry with a contested Acrobatics check."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Nature's Gift",
+					"entries": [
+						"You have proficiency in the Nature and Medicine skills."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Grasping Underbrush",
+					"entries": [
+						"When you Take Root, the roots instead extend to all spaces within 10 feet. While rooted, you can use your reaction to attempt to restrain a creature that enters or starts its turn within your roots. If the creature fails a Dexterity saving throw, it is Restrained until the start of its next turn. The DC for this saving throw equals 8 + your Constitution modifier + your proficiency bonus."
+					]
+				}
+			]
+		},
+		{
+			"name": "Greencap",
+			"source": "FUA",
+			"raceName": "Dendra",
+			"raceSource": "FUA",
+			"ability": [
+				{
+					"int": 1
+				}
+			],
+			"size": [
+				"M",
+				"S"
+			],
+			"hasFluffImages": true,
+			"darkvision": 60,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Darkvision",
+					"entries": [
+						"You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of grey."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Touch of Decay",
+					"entries": [
+						"You know the {@spell chill touch} or {@spell infestation|XGE} cantrip. Constitution is the spellcasting ability for this spell."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Arcane Beacon",
+					"entries": [
+						"While rooted, all spells you cast that require you to make an attack roll or for a creature to make a saving throw have their range doubled."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Parasitic Roots",
+					"entries": [
+						"As an action, you can make a melee spell attack against another creature. Constitution is the spellcasting ability for this attack. On a hit, the creature takes 3d10 Necrotic damage. If the creature is your size or smaller, the creature is Grappled. If the creature is larger, you can immediately use the Take Root ability to attach to the creature. When this creature moves, you are carried with it.",
+						"Once you use this ability, you can't use it again until you complete a short or long rest."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Dominate Host",
+					"entries": [
+						"If a creature dies while you are rooted to it, you can substitute your movement for any of this creature’s movement types for the duration of the root. You can also use Take Root on a creature that has died within the past minute to gain this benefit. This creature must be larger than you."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Photosynthesis",
+					"entries": [
+						"Greencaps do not gain the benefit of Photosynthesis. See Sapping Roots."
+					],
+					"data": {
+						"overwrite": "Photosynthesis"
+					}
+				},
+				{
+					"type": "entries",
+					"name": "Taproots",
+					"entries": [
+						"Greencaps do not gain the benefit of Taproots. See Sapping Roots."
+					],
+					"data": {
+						"overwrite": "Taproots"
+					}
+				},
+				{
+					"type": "entries",
+					"name": "Sapping Roots",
+					"entries": [
+						"Greencaps do not gain the benefit of Photosynthesis or Taproots like other Dendra. Instead, if you remain rooted on a natural surface or the flesh of a Large or larger creature for one hour (the creature does not need to be alive), you gain the benefit of eating and drinking for a full day."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Mycotoxin",
+					"entries": [
+						"Any creature that hits you with a bite attack takes 1d4 poison damage. If you sever a limb as described in the Regrowth ability, it does not become nonmagical wood. The limb contains enough basic poison to fill one vial. This poison will retain its potency for one day after the limb has been severed. You are immune to this poison."
+					]
+				}
+			]
+		},
+		{
+			"name": "Bloomling",
+			"source": "FUA",
+			"raceName": "Dendra",
+			"raceSource": "FUA",
+			"ability": [
+				{
+					"cha": 1
+				}
+			],
+			"size": [
+				"S"
+			],
+			"hasFluffImages": true,
+			"skillProficiencies": [
+				{
+					"persuasion": true,
+					"performance": true
+				}
+			],
+			"languageProficiencies": [
+				{
+					"any": 1
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Botanical Charm",
+					"entries": [
+						"You know the {@spell druidcraft} cantrip and have proficiency in the Persuasion and Performance skills."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Arboreal Ambassadors",
+					"entries": [
+						"You can speak, read, and write one extra language of your choice. Additionally, you are able to cast the {@spell speak with plants} spell once with this trait and regain the ability to do so when you finish a long rest."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Potent Pollen",
+					"entries": [
+						"When you use the Take Root action, wildflowers sprout in all spaces within 5 feet of you, immediately releasing a thick pollen that fills the air of these spaces. You can choose one of three pollen types when you take root, and this type of pollen is continually released into the air while you are rooted and remains in the air for one minute after your root ends. Any creature that starts its turn or moves into a pollinated space is affected by this pollen as described below. Your pollen has no effect on Plants and creatures that do not breathe. Any pollen remaining in the air after your root ends loses its effectiveness if blown away, such as with the {@spell gust|XGE} cantrip.",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"name": "Sneeze.",
+									"entry": "Creatures have a sneezing fit, causing them to become Blinded until the start of their next turn."
+								},
+								{
+									"type": "item",
+									"name": "Poison.",
+									"entry": "Creatures are Poisoned until the start of their next turn."
+								},
+								{
+									"type": "item",
+									"name": "Sleep.",
+									"entry": "Creatures are affected by the {@spell sleep} spell, though the effect will persist and affect any new creatures that enter pollinated spaces. Keep track of the total hit points the spell affects, subtracting a creature’s hit points from the total if it is put to sleep. After being put to sleep by this pollen, creatures are immune to reapplication of its effects for one hour."
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Spriggan",
+			"source": "FUA",
+			"raceName": "Dendra",
+			"raceSource": "FUA",
+			"ability": [
+				{
+					"dex": 1
+				}
+			],
+			"size": [
+				"S"
+			],
+			"hasFluffImages": true,
+			"speed": 30,
+			"skillProficiencies": [
+				{
+					"survival": true,
+					"acrobatics": true
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Take Root",
+					"entries": [
+						"As an action or a bonus action, you can extend roots into the surface you're standing on, gaining the benefit of the Dodge action as you twist and contort yourself to anchor yourself to the ground. When you take root, all spaces within 5 feet (including the space you occupy) become difficult terrain for one hour. While rooted, your speed is always 0, and you cannot be pushed, pulled, or otherwise moved without the aid of magic that would teleport you (or the ground to which you're rooted) to another location. While rooted, you are immune to the Prone condition. You can remain rooted for up to one hour, but you can end it as a bonus action. You remain rooted even if you are incapacitated, though you are separated from your roots if you take 100 Slashing damage or if you change form (such as with the Polymorph spell), unless the new form is a Plant.",
+						"You can use Take Root three times, regaining all uses when you complete a short or long rest."
+					],
+					"data": {
+						"overwrite": "Take Root"
+					}
+				},
+				{
+					"type": "entries",
+					"name": "Ow! It stabbed me!",
+					"entries": [
+						"Your limbs are natural weapons, which you can use to make unarmed strikes. If you hit with them, you deal piercing damage equal to 1d4 + your Strength or Dexterity modifier, instead of the bludgeoning damage normal for an unarmed strike. They are considered finesse weapons with which you are proficient."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Not the face!",
+					"entries": [
+						"You know the {@spell primal savagery|XGE} or {@spell shillelagh} cantrip. Constitution is your spellcasting ability for this spell. For the purposes of Shillelagh, your limbs can be considered a club you are holding."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Get that thing away from me!",
+					"entries": [
+						"You have proficiency in the Survival and Acrobatics skills."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Where did it go?",
+					"entries": [
+						"You can use the Take Root action three times (instead of once), and can do so as a bonus action. When you Take Root, the roots are tall and jagged, providing half cover to Small or smaller creatures. Any creature that moves to or within the area takes 2d4 piercing damage for every 5 feet it travels. Additionally, the roots are tall enough for a Small or smaller creature to use as concealment for the Hide action.",
+						"You can use your roots to perform melee attacks with your natural weapons. While you are rooted, you gain a reach of 5 feet, but this can only be used to make attacks as described by Ow! It stabbed me! or Not the Face!"
+					]
+				}
+			]
+		},
 		{
 			"name": "Mantis",
 			"source": "Himo",

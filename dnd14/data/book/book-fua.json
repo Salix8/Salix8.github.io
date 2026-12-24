@@ -1,0 +1,27 @@
+{
+	"data": [
+		{
+			"type": "section",
+			"name": "Races",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Dendra",
+					"entries": [
+						"Select a Dendra subrace to view its traits.",
+						{
+							"type": "list",
+							"items": [
+								"{@race Dendra (Treefolk)|FUA}",
+								"{@race Dendra (Shrubkin)|FUA}",
+								"{@race Dendra (Greencap)|FUA}",
+								"{@race Dendra (Bloomling)|FUA}",
+								"{@race Dendra (Spriggan)|FUA}"
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

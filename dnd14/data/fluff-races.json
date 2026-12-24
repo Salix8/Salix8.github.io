@@ -6,6 +6,71 @@
 	},
 	"raceFluff": [
 		{
+			"name": "Dendra (Treefolk)",
+			"source": "FUA",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "races/FUA/treefolk.webp"
+					}
+				}
+			]
+		},
+		{
+			"name": "Dendra (Shrubkin)",
+			"source": "FUA",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "races/FUA/shrubkin.webp"
+					}
+				}
+			]
+		},
+		{
+			"name": "Dendra (Greencap)",
+			"source": "FUA",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "races/FUA/greencap.webp"
+					}
+				}
+			]
+		},
+		{
+			"name": "Dendra (Bloomling)",
+			"source": "FUA",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "races/FUA/bloomling.webp"
+					}
+				}
+			]
+		},
+		{
+			"name": "Dendra (Spriggan)",
+			"source": "FUA",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "internal",
+						"path": "races/FUA/spriggan.webp"
+					}
+				}
+			]
+		},
+		{
 			"name": "Elfo de Sangre",
 			"source": "Himo",
 			"entries": [
