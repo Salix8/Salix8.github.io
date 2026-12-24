@@ -72,7 +72,7 @@ describe("Published homebrew manuals", () => {
 				const bestiary = books.find(({book}) => book.id === source.json).body.data.find(it => it.name === "Bestiario");
 				const monsters = pack.monster.filter(it => it.source === source.json);
 				const links = bestiary.entries[0].items;
-				if (source.json === "Myc") expect(bestiary.entries[0].columns).toBe(3);
+				if (source.json === "Myc") expect(bestiary.entries[0].columns).toBe(2);
 				if (source.json === "CdU") expect(bestiary.entries[0].columns).toBeUndefined();
 				expect(links).toHaveLength(monsters.length);
 				expect(new Set(links)).toEqual(new Set(monsters.map(it => `{@creature ${it.name}|${it.source}}`)));
