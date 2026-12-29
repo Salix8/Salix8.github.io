@@ -91302,7 +91302,7 @@
 		{
 			"id": 16136,
 			"c": 10,
-			"u": "dendra_fua",
+			"u": "dendra_rua",
 			"s": 118,
 			"h": 1,
 			"n": "Dendra"
@@ -91310,7 +91310,7 @@
 		{
 			"id": 16137,
 			"c": 10,
-			"u": "dendra%20(bloomling)_fua",
+			"u": "dendra%20(bloomling)_rua",
 			"s": 118,
 			"h": 1,
 			"n": "Dendra (Bloomling)"
@@ -91318,7 +91318,7 @@
 		{
 			"id": 16138,
 			"c": 10,
-			"u": "dendra%20(greencap)_fua",
+			"u": "dendra%20(greencap)_rua",
 			"s": 118,
 			"h": 1,
 			"n": "Dendra (Greencap)"
@@ -91326,7 +91326,7 @@
 		{
 			"id": 16139,
 			"c": 10,
-			"u": "dendra%20(shrubkin)_fua",
+			"u": "dendra%20(shrubkin)_rua",
 			"s": 118,
 			"h": 1,
 			"n": "Dendra (Shrubkin)"
@@ -91334,7 +91334,7 @@
 		{
 			"id": 16140,
 			"c": 10,
-			"u": "dendra%20(spriggan)_fua",
+			"u": "dendra%20(spriggan)_rua",
 			"s": 118,
 			"h": 1,
 			"n": "Dendra (Spriggan)"
@@ -91342,7 +91342,7 @@
 		{
 			"id": 16141,
 			"c": 10,
-			"u": "dendra%20(treefolk)_fua",
+			"u": "dendra%20(treefolk)_rua",
 			"s": 118,
 			"h": 1,
 			"n": "Dendra (Treefolk)"
@@ -96181,9 +96181,9 @@
 		{
 			"id": 16702,
 			"c": 44,
-			"u": "fua",
+			"u": "rua",
 			"s": 118,
-			"n": "Forgotten Unearthed Arcana"
+			"n": "Reclaimed Unearthed Arcana"
 		},
 		{
 			"id": 16703,
@@ -137828,7 +137828,7 @@
 			"OGA": 115,
 			"XMtS": 116,
 			"EEPC": 117,
-			"FUA": 118,
+			"RUA": 118,
 			"ToR": 119,
 			"VNotEE": 120,
 			"HFStCM": 121,

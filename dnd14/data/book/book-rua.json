@@ -12,11 +12,11 @@
 						{
 							"type": "list",
 							"items": [
-								"{@race Dendra (Treefolk)|FUA}",
-								"{@race Dendra (Shrubkin)|FUA}",
-								"{@race Dendra (Greencap)|FUA}",
-								"{@race Dendra (Bloomling)|FUA}",
-								"{@race Dendra (Spriggan)|FUA}"
+								"{@race Dendra (Treefolk)|RUA}",
+								"{@race Dendra (Shrubkin)|RUA}",
+								"{@race Dendra (Greencap)|RUA}",
+								"{@race Dendra (Bloomling)|RUA}",
+								"{@race Dendra (Spriggan)|RUA}"
 							]
 						}
 					]

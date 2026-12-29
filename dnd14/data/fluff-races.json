@@ -7,7 +7,7 @@
 	"raceFluff": [
 		{
 			"name": "Dendra (Treefolk)",
-			"source": "FUA",
+			"source": "RUA",
 			"images": [
 				{
 					"type": "image",
@@ -20,7 +20,7 @@
 		},
 		{
 			"name": "Dendra (Shrubkin)",
-			"source": "FUA",
+			"source": "RUA",
 			"images": [
 				{
 					"type": "image",
@@ -33,7 +33,7 @@
 		},
 		{
 			"name": "Dendra (Greencap)",
-			"source": "FUA",
+			"source": "RUA",
 			"images": [
 				{
 					"type": "image",
@@ -46,7 +46,7 @@
 		},
 		{
 			"name": "Dendra (Bloomling)",
-			"source": "FUA",
+			"source": "RUA",
 			"images": [
 				{
 					"type": "image",
@@ -59,7 +59,7 @@
 		},
 		{
 			"name": "Dendra (Spriggan)",
-			"source": "FUA",
+			"source": "RUA",
 			"images": [
 				{
 					"type": "image",

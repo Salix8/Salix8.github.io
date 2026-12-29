@@ -1,9 +1,9 @@
 {
 	"book": [
 		{
-			"name": "Forgotten Unearthed Arcana",
-			"id": "FUA",
-			"source": "FUA",
+			"name": "Reclaimed Unearthed Arcana",
+			"id": "RUA",
+			"source": "RUA",
 			"group": "homebrew",
 			"contents": [
 				{

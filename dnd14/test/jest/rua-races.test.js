@@ -14,20 +14,20 @@ const read = path => JSON.parse(fs.readFileSync(new URL(path, import.meta.url), 
 const races = read("../../data/races.json");
 const fluff = read("../../data/fluff-races.json");
 const books = read("../../data/books.json");
-const book = read("../../data/book/book-fua.json");
+const book = read("../../data/book/book-rua.json");
 const variants = ["Treefolk", "Shrubkin", "Greencap", "Bloomling", "Spriggan"];
-const base = races.race.find(it => it.name === "Dendra" && it.source === "FUA");
+const base = races.race.find(it => it.name === "Dendra" && it.source === "RUA");
 
-describe("Forgotten Unearthed Arcana", () => {
+describe("Reclaimed Unearthed Arcana", () => {
 	it("registers the source and a navigable race catalogue", () => {
-		expect(Parser.sourceJsonToFull("FUA")).toBe("Forgotten Unearthed Arcana");
-		expect(SourceUtil.isSiteSource("FUA")).toBe(true);
-		expect(books.book.find(it => it.id === "FUA").contents[0].name).toBe(book.data[0].name);
-		for (const name of variants) expect(JSON.stringify(book)).toContain(`Dendra (${name})|FUA`);
+		expect(Parser.sourceJsonToFull("RUA")).toBe("Reclaimed Unearthed Arcana");
+		expect(SourceUtil.isSiteSource("RUA")).toBe(true);
+		expect(books.book.find(it => it.id === "RUA").contents[0].name).toBe(book.data[0].name);
+		for (const name of variants) expect(JSON.stringify(book)).toContain(`Dendra (${name})|RUA`);
 	});
 
 	it("merges the shared and variant traits without contradictory roots or feeding", () => {
-		const subraces = races.subrace.filter(it => it.raceName === "Dendra" && it.raceSource === "FUA");
+		const subraces = races.subrace.filter(it => it.raceName === "Dendra" && it.raceSource === "RUA");
 		expect(subraces.map(it => it.name)).toEqual(variants);
 		for (const subrace of subraces) {
 			const merged = Renderer.race._getMergedSubrace(base, JSON.parse(JSON.stringify(subrace)));
@@ -50,11 +50,11 @@ describe("Forgotten Unearthed Arcana", () => {
 	});
 
 	it("links each subrace to its image in Salix8-assets", async () => {
-		const entries = fluff.raceFluff.filter(it => it.source === "FUA");
+		const entries = fluff.raceFluff.filter(it => it.source === "RUA");
 		const load = jest.spyOn(DataUtil, "loadJSON").mockResolvedValue({raceFluff: entries});
 		try {
 			for (const name of variants) {
-				const sr = races.subrace.find(it => it.source === "FUA" && it.name === name);
+				const sr = races.subrace.find(it => it.source === "RUA" && it.name === name);
 				const merged = Renderer.race._getMergedSubrace(base, JSON.parse(JSON.stringify(sr)));
 				const result = await Renderer.race.pGetFluff(merged);
 				const path = result.images[0].href.path;

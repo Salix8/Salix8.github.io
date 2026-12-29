@@ -8,7 +8,7 @@
 	"race": [
 		{
 			"name": "Dendra",
-			"source": "FUA",
+			"source": "RUA",
 			"creatureTypes": [
 				"humanoid",
 				"plant"
@@ -12609,9 +12609,9 @@
 	"subrace": [
 		{
 			"name": "Treefolk",
-			"source": "FUA",
+			"source": "RUA",
 			"raceName": "Dendra",
-			"raceSource": "FUA",
+			"raceSource": "RUA",
 			"ability": [
 				{
 					"str": 1
@@ -12652,9 +12652,9 @@
 		},
 		{
 			"name": "Shrubkin",
-			"source": "FUA",
+			"source": "RUA",
 			"raceName": "Dendra",
-			"raceSource": "FUA",
+			"raceSource": "RUA",
 			"ability": [
 				{
 					"wis": 1
@@ -12703,9 +12703,9 @@
 		},
 		{
 			"name": "Greencap",
-			"source": "FUA",
+			"source": "RUA",
 			"raceName": "Dendra",
-			"raceSource": "FUA",
+			"raceSource": "RUA",
 			"ability": [
 				{
 					"int": 1
@@ -12792,9 +12792,9 @@
 		},
 		{
 			"name": "Bloomling",
-			"source": "FUA",
+			"source": "RUA",
 			"raceName": "Dendra",
-			"raceSource": "FUA",
+			"raceSource": "RUA",
 			"ability": [
 				{
 					"cha": 1
@@ -12862,9 +12862,9 @@
 		},
 		{
 			"name": "Spriggan",
-			"source": "FUA",
+			"source": "RUA",
 			"raceName": "Dendra",
-			"raceSource": "FUA",
+			"raceSource": "RUA",
 			"ability": [
 				{
 					"dex": 1
